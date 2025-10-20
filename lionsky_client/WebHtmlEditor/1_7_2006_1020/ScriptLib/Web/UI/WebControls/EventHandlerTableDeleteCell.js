@@ -1,0 +1,1 @@
+﻿Include(ll0[0x877]);ll3de[ll0[0x5]]= new WebHtmlEditorEventTableHandel;function ll3de(llb6,ll27){WebHtmlEditorEventTableHandel.call(this,llb6,true,ll27);} ;ll3de[ll0[0x5]][ll0[0x78e]]=function (){return  new ll3de(this[ll0[0x4e]],this.lai);} ;ll3de[ll0[0x5]][ll0[0x59]]=function (){var lld5=this.lafv();if(!lld5){return false;} lld5[ll0[0x3e]].removeChild(lld5);return true;} ;

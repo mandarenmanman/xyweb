@@ -1,0 +1,22 @@
+@charset "utf-8";
+/*************************************
+* 文件名称：
+* 作    者：
+* 创建日期：
+* 最后修改：
+* 文件版本：
+* 内容概要： 页面引入样式文件
+*************************************/
+@import url("common.css");
+
+@import url("button.css");
+
+@import url("content_index_bak.css");
+
+@import url("layout_1col_01.css");
+
+@import url("layout_index.css");
+
+@import url("FrontColumns.css");
+
+@import url("generalSearch.css");

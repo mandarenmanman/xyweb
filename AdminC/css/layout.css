@@ -1,0 +1,214 @@
+﻿*
+{
+	margin: 0;
+	padding: 0;
+	font-family: 微软雅黑,Verdana,Arial,Helvetica,sans-serif;
+}
+body
+{
+	background-color: #C3DAF9;
+	overflow: hidden;
+}
+img
+{
+	border: none;
+}
+
+/***** Login *****/
+#loginbar
+{
+	margin-top: -210px;
+	z-index: 1;
+	left: 50%;
+	margin-left: -220px;
+	width: 600px;
+	position: absolute;
+	top: 50%;
+	height: 420px;
+}
+#loginbar .logintop
+{
+	font-size: 0px;
+	line-height: 15px;
+	height: 66px;
+}
+ul
+{
+	list-style-type: none;
+}
+li
+{
+	list-style-type: none;
+}
+.formnav
+{
+	background: url(images/loginconter.gif) repeat-y left top;
+}
+.formnav dl
+{
+	padding: 20px 30px 0 60px;
+}
+.formnav dt
+{
+	line-height: 45px;
+	height: 40px;
+	width: 80px;
+	float: left;
+	text-align: right;
+}
+.formnav dd
+{
+	line-height: 35px;
+	height: 40px;
+}
+.formnav label
+{
+	padding-right: 15px;
+	font-weight: bold;
+	font-size: 14px;
+	color: #666;
+}
+.formnav dd img
+{
+	margin-bottom: -18px;
+	margin-left: 20px;
+}
+.imgButtom
+{
+	border-right: 0px;
+	border-top: 0px;
+	margin-left: 65px;
+	border-left: 0px;
+	width: 60px;
+	cursor: pointer;
+	border-bottom: 0px;
+	height: 26px;
+}
+.label
+{
+	width: 80px;
+	text-align: right;
+}
+#copyright
+{
+	left: 44%;
+	margin-bottom: -180px;
+	margin-left: -220px;
+	bottom: 50%;
+	position: absolute;
+	height: 100px;
+	text-align: center;
+}
+.dvCopyrightInfo
+{
+	width: 600px;
+	margin: 0 auto;
+	font-size: 11px;
+	padding-top: 10px;
+	font-family: arial;
+	text-align: center;
+	border-top: 1px solid #ccc;
+}
+.dvCopyrightInfo a
+{
+	color: #fff;
+	text-decoration: none;
+}
+
+/*****  top *****/
+.dvImg
+{
+	width: 100%;
+	background: url('images/top_bg.gif');
+}
+.dvTopNotice
+{
+	font-size: 12px;
+	background: url('images/bg2.gif');
+	height: 32px;
+}
+.dvTopNoticeIcon
+{
+	margin: 2px 0 0 30px;
+	float: left;
+}
+.dvNoticeInfo
+{
+	float: left;
+	padding: 6px 0 0 10px;
+}
+#spNotice
+{
+	color: #CC0000;
+}
+.dvLogout
+{
+	float: right;
+	padding: 6px 10px 0 0;
+}
+
+/*****  left *****/
+.dvLeftMenu
+{
+	background-color: #C9DEFA;
+	width: 200px;
+	border-right: 1px solid #98C0F4;
+	float: left;
+}
+.dvLeftMenuList
+{
+	margin-top: 10px;
+}
+.dvLeftMenuList a
+{
+	color: #083772;
+	text-decoration: none;
+	font-size: 12px;
+	display: block !important;
+	display: inline;
+	width: 188px !important;
+	text-align: center;
+	background: url('images/menubg.gif') right no-repeat;
+	height: 23px;
+	line-height: 23px;
+	padding-right: 10px;
+	margin-bottom: 2px;
+}
+
+.dvLeftMenuList a:hover
+{
+	color: #7B2E00;
+	background: url('images/menubg_hover.gif') right no-repeat;
+}
+.dvMid
+{
+	float: left;
+	width: 18px;
+}
+
+/*****  main *****/
+.dvMainContain
+{
+	background-color: #fff;
+	float: left;
+}
+
+/***** foot *****/
+.dvFoot
+{
+	font-size: 12px;
+	float: left;
+	width: 100%;
+	border-top: 1px solid #98C0F4;
+}
+.dvFootInfoL
+{
+	float: left;
+	width: 300px;
+	padding-left: 240px;
+}
+.dvFootInfoR
+{
+	float: right;
+	width: 300px;
+}

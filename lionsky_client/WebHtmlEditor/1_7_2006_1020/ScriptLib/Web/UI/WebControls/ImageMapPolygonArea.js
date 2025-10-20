@@ -1,0 +1,1 @@
+﻿Include(ll0[0x9f5]);function ll476(){this[ll0[0x707]]=IanImageMapShapeOptions[ll0[0x9e4]];} ;ll476[ll0[0x5]]= new ll44c();ll476[ll0[0x5]][ll0[0x829]]=function (){alert(ll0[0xa6b]);} ;

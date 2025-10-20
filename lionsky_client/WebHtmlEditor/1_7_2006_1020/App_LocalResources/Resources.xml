@@ -1,0 +1,1993 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Root>
+  <ResourcesName name="BaseEditor">
+    <date name="CODE_MODE">
+      <value>代码模式</value>
+    </date>
+    <date name="EDIT_MODE">
+      <value>编辑模式</value>
+    </date>
+    <date name="VIEW_MODE">
+      <value>预览模式</value>
+    </date>
+    <date name="ChangeSizeMinish">
+      <value>减小编辑区</value>
+    </date>
+    <date name="ChangeSizeHeighten">
+      <value>增高编辑区</value>
+    </date>
+    <date name="Typing">
+      <value>键入...</value>
+    </date>
+    <date name="InsertTable">
+      <value>插入表格</value>
+    </date>			
+    <date name="TableWizard">
+      <value>绘制表格</value>
+    </date>	   
+    <date name="SetCellProperties">
+      <value>单元格属性</value>
+    </date>
+	  <date name="RemoteUpload">
+		  <value>远程上传图片</value>
+	  </date>
+    <date name="ImageManager">
+      <value>图片管理</value>
+    </date>
+    <date name="FlashManager">
+      <value>Flash管理</value>
+    </date>
+    <date name="MediaManager">
+      <value>多媒体管理</value>
+    </date>
+    <date name="FileManager">
+      <value>其他文件管理</value>
+    </date>	 
+    <date name="Help">
+      <value>帮助</value>
+    </date>
+    <date name="MainToolbar">
+      <value>主工具栏</value>
+    </date>
+    <date name="InsertToolbar">
+      <value>插入工具栏</value>
+    </date>
+    <date name="Toolbar1">
+      <value>工具栏1</value>
+    </date>
+    <date name="DropdownToolbar">
+      <value>下拉工具栏</value>
+    </date>
+    <date name="ResizeCommand">
+      <value>调整物体</value>
+    </date>
+    <date name="SetHtml">
+      <value>Set Html</value>
+    </date>
+    <date name="ExecuteClientCommandErrorMsg">
+      <value>执行客户端事件 {0} 错误:{1}</value>
+    </date>
+    <date name="NoFindCommandErrorMsg">
+      <value>找不到命令 {0} 请更新你的命令列表</value>
+    </date>
+    <date name="DialogToolbar">
+      <value>对话框工具栏</value>
+    </date>
+	  <date name="Cut">
+		  <value>剪切</value>
+	  </date>
+	  <date name="Copy">
+		  <value>复制</value>
+	  </date>
+	  <date name="Paste">
+		  <value>粘贴</value>
+	  </date>
+	  <date name="InsertDate">
+		  <value>插入日期</value>
+	  </date>
+	  <date name="InsertTime">
+		  <value>插入时间</value>
+	  </date>
+    <date name="ToolNotSupportedByNetscape">
+      <value><![CDATA[这个工具不支持在 Mozilla 和 Netscape 下浏览.{0}]]></value>
+    </date>
+    <date name="InsertFieldsetTitle">
+      <value>标题</value>
+    </date>
+    <date name="InsertFieldsetContent">
+      <value>内容</value>
+    </date>
+    <date name="InsertQuoteTitle">
+      <value>以下是引用片段：</value>
+    </date>
+    <date name="TemplateManager">
+      <value>模板管理</value>
+    </date>
+    <date name="LinkManager">
+      <value>链接管理</value>
+    </date>
+    <date name="Enter">
+      <value>回车</value>
+    </date>
+    <date name="ShiftEnter">
+      <value>回车</value>
+    </date>
+    <date name="Bold">
+      <value>粗体</value>
+    </date>
+    <date name="UseCtrl_C">
+      <value>请使用 Ctrl+C</value>
+    </date>
+    <date name="FindAndReplace">
+      <value>查找和替换</value>
+    </date>
+    <date name="Zoom">
+      <value>推进</value>
+    </date>
+    <date name="UseCtrl_V">
+      <value>请使用 Ctrl+V</value>
+    </date>
+    <date name="UseCtrl_X">
+      <value>请使用 Ctrl+X</value>
+    </date>	 
+    <date name="FormatBlock">
+      <value>段落格式</value>
+    </date>
+	<date name="FormatBlock.options">
+      <value><![CDATA[
+		[["ClearFormatting","body"],["Normal","Normal"],["<h1>标题一</h1>","<h1>"],["<h2>标题二</h2>","<h2>"],["<h3>标题三</h3>","<h3>"],["<h4>标题四</h4>","<h4>"],["<h5>标题五</h5>","<h5>"],["<dir>目标列表</dir>","<dir>"],["<menu>菜单列表</menu>","<menu>"],["<pre>已编排格式</pre>","<pre>"],["<address>地址</address>","<address>"]]
+		]]></value>
+    </date>		
+    <date name="Normal">
+      <value>Normal</value>
+    </date>
+    <date name="ClearFormatting">
+      <value>清除格式化</value>
+    </date>
+    <date name="FormatStripper">
+      <value>删除文字格式</value>
+    </date>
+    <date name="ClearAllHtmlTags">
+      <value>所有的HTML标签</value>
+    </date>
+    <date name="ClearWordFormatting">
+      <value>所有的Word标签</value>
+    </date>
+    <date name="ClearCssFormatting">
+      <value>所有的样式表</value>
+    </date>
+    <date name="ClearFontTags">
+      <value>所有的字体标签</value>
+    </date>
+    <date name="ClearSpanTags">
+      <value>所有的SPAN标签</value>
+    </date>
+    <date name="ImageMapManager">
+      <value>图片热点链接</value>
+    </date>
+    <date name="ApplyClass">
+      <value>应用CSS样式</value>
+    </date>
+    <date name="AskWordCleaning">
+      <value><![CDATA[你要粘贴的内容好象是从Word中拷出来的，是否要先清除Word格式再粘贴？]]></value>
+    </date>
+    <date name="AddCustomColor">
+      <value>添加自定义颜色...</value>
+    </date>
+    <date name="PromptColor">
+      <value>请输入自定义的十六进制颜色值:</value>
+    </date>
+    <date name="AddCustomHexColor">
+      <value>添加16进制颜色...</value>
+    </date>	  
+    <date name="CodeHighlighter">
+      <value>代码加亮</value>
+    </date>	
+    <date name="PropertyControl.className.Text">
+      <value>Class</value>
+    </date>	
+    <date name="PropertyControl.borderColor.Text">
+      <value>Border Color</value>
+    </date>	
+    <date name="PropertyControl.bgColor.Text">
+      <value>BgColor</value>
+    </date>	 
+    <date name="PropertyControl.align.Text">
+      <value>Alignment</value>
+    </date>	 
+    <date name="PropertyControl.href.Text">
+      <value>URL</value>
+    </date>	  
+    <date name="PropertyControl.title.Text">
+      <value>ToolTip</value>
+    </date>	  
+    <date name="PropertyControl.target.Text">
+      <value>Target</value>
+    </date>	
+    <date name="PropertyControl.alt.Text">
+      <value>ToolTip</value>
+    </date>
+	<date name="PropertyControl.target.options">
+      <value><![CDATA[
+		[["_blank", "New Window"],["_self", "Same Window"],["_parent", "Parent Window"],["_top", "Browser Window"],["_search", "Search Pane"],["_media", "Media Pane"]]
+		]]></value>
+    </date>	  
+    <date name="PropertyControl.action.Text">
+      <value>Action</value>
+    </date>	  
+    <date name="PropertyControl.NAME.Text">
+      <value>Name</value>
+    </date>	  
+    <date name="PropertyControl.name.Text">
+      <value>Name</value>
+    </date>	 
+    <date name="PropertyControl.width.Text">
+      <value>Width</value>
+    </date> 
+    <date name="PropertyControl.height.Text">
+      <value>Height</value>
+    </date>	 
+    <date name="PropertyControl.vAlign.Text">
+      <value>Vertical Alignment</value>
+    </date>	 
+    <date name="PropertyControl.cellSpacing.Text">
+      <value>CellSpacing</value>
+    </date>
+    <date name="PropertyControl.cellPadding.Text">
+      <value>CellPadding</value>
+    </date>	
+    <date name="PropertyControl.border.Text">
+      <value>Border Width</value>
+    </date>
+    <date name="PropertyControl.noWrap.Text">
+      <value>NoWrap</value>
+    </date>	
+    <date name="PropertyControl.value.Text">
+      <value>Value</value>
+    </date>	
+    <date name="PropertyControl.id.Text">
+      <value>Id</value>
+    </date>		
+    <date name="PropertyControl.accesskey.Text">
+      <value>Accesskey</value>
+    </date>
+    <date name="PropertyControl.abbr.Text">
+      <value>Abbr</value>
+    </date>	
+    <date name="PropertyControl.atomicselection.Text">
+      <value>Atomicselection</value>
+    </date>	 
+    <date name="PropertyControl.cols.Text">
+      <value>Cols</value>
+    </date>	 
+    <date name="PropertyControl.colspan.Text">
+      <value>Colspan</value>
+    </date>	 
+    <date name="PropertyControl.contenteditable.Text">
+      <value>Contenteditable</value>
+    </date>	
+    <date name="PropertyControl.disabled.Text">
+      <value>Disabled</value>
+    </date>	 
+    <date name="PropertyControl.dir.Text">
+      <value>Dir</value>
+    </date>	
+    <date name="PropertyControl.frame.Text">
+      <value>Frame</value>
+    </date>	
+    <date name="PropertyControl.hspace.Text">
+      <value>Hspace</value>
+    </date>	
+    <date name="PropertyControl.loop.Text">
+      <value>Loop</value>
+    </date>	
+    <date name="PropertyControl.unselectable.Text">
+      <value>Unselectable</value>
+    </date>	
+    <date name="PropertyControl.noshade.Text">
+      <value>Noshade</value>
+    </date>	
+    <date name="PropertyControl.rows.Text">
+      <value>Rows</value>
+    </date>	 
+    <date name="PropertyControl.readonly.Text">
+      <value>Readonly</value>
+    </date>	   
+    <date name="PropertyControl.rowspan.Text">
+      <value>Rowspan</value>
+    </date>	   
+    <date name="PropertyControl.rulesn.Text">
+      <value>Rules</value>
+    </date>	  
+    <date name="PropertyControl.summary.Text">
+      <value>Summary</value>
+    </date>	 	  
+    <date name="PropertyControl.start.Text">
+      <value>Start</value>
+    </date>		  
+    <date name="PropertyControl.src.Text">
+      <value>Src</value>
+    </date>	 	  
+    <date name="PropertyControl.size.Text">
+      <value>Size</value>
+    </date>	 	  
+    <date name="PropertyControl.vspace.Text">
+      <value>Vspace</value>
+    </date>
+    <date name="FontName">
+      <value>字体名称</value>
+    </date>
+    <date name="FontSize">
+      <value>字体大小</value>
+    </date>
+    <date name="ForeColor">
+      <value>字体颜色</value>
+    </date>
+    <date name="BackColor">
+      <value>背景颜色</value>
+    </date>
+    <date name="InsertRowAbove">
+      <value>插入行(在上方)</value>
+    </date>	 
+    <date name="InsertRowBelow">
+      <value>插入行(在下方)</value>
+    </date>	 	 
+    <date name="DeleteRow">
+      <value>删除行</value>
+    </date>
+    <date name="InsertColumnLeft">
+      <value>插入行(在左侧)</value>
+    </date>
+    <date name="InsertColumnRight">
+      <value>插入行(在右侧)</value>
+    </date>
+    <date name="DeleteColumn">
+      <value>删除整列</value>
+    </date>
+    <date name="MergeColumns">
+      <value>合并单元格(向右侧)</value>
+    </date>
+    <date name="MergeRows">
+      <value>合并单元格(向下方)</value>
+    </date>
+    <date name="SplitCell">
+      <value>拆分单元格</value>
+    </date>
+    <date name="DeleteCell">
+      <value>删除单元格</value>
+    </date>
+    <date name="DeleteTable">
+      <value>删除表格</value>
+    </date>	
+    <date name="SetTableProperties">
+      <value>表格属性</value>
+    </date>
+	  <date name="SetHRProperties">
+		  <value>水平线属性</value>
+	  </date>	
+	  <date name="ShowBorders">
+      <value>指导方针</value>
+    </date>
+    <date name="InsertFormElement">
+      <value>插入表单元素</value>
+    </date>
+    <date name="InsertSymbol">
+      <value>插入符号</value>
+    </date>
+    <date name="FormForm">
+      <value>插入表单</value>
+    </date>
+    <date name="FormButton">
+      <value>插入按钮</value>
+    </date>
+    <date name="FormCheckbox">
+      <value>插入复选框</value>
+    </date>
+    <date name="FormHidden">
+      <value>插入隐藏域</value>
+    </date>
+    <date name="FormSelect">
+      <value>插入下拉列表</value>
+    </date>
+    <date name="FormRadio">
+      <value>插入单选按钮</value>
+    </date>
+    <date name="FormPassword">
+      <value>插入密码框</value>
+    </date>
+    <date name="FormReset">
+      <value>插入重置按钮</value>
+    </date>
+    <date name="FormSubmit">
+      <value>插入提交按钮</value>
+    </date>
+    <date name="FormText">
+      <value>插入输入框</value>
+    </date>
+    <date name="FormTextarea">
+      <value>插入输入区</value>
+    </date>
+    <date name="FormDIV">
+      <value>插入层</value>
+    </date>
+    <date name="InsertHorizontalRule">
+      <value>插入水平线</value>
+    </date>
+    <date name="InsertEmot">
+      <value>插入表情</value>
+    </date>
+    <date name="WebHtmlEditorViewDom">
+      <value>查看 DOM</value>
+    </date>	
+    <date name="StatisticsWords">
+      <value>单词：</value>
+    </date>
+    <date name="StatisticsCharacters">
+      <value>字符：</value>
+    </date>
+    <date name="RemoveElementTag">
+      <value>移除标签</value>
+    </date>	 
+    <date name="WebHtmlEditorViewRuntimeHtml">
+      <value>运行时查看 HTML 代码</value>
+    </date>	  
+    <date name="InvalidNumber.Value">
+      <value>请输入一个整数</value>
+    </date>	 
+    <date name="FontNameArray.options">
+      <value><![CDATA[
+		["宋体", "新宋体", "黑体", "楷体_GB2312", "仿宋_GB2312", "隶书", "幼圆", "方正舒体", "方正姚体", "华文彩云", "华文仿宋", "华文细黑", "华文新魏", "华文行楷", "华文中宋", "Agency FB", "Arial", "Arial Black", "Arial Narrow", "Arial Rounded MT Bold", "Batang", "BatangChe", "Blackadder ITC", "Bodoni MT", "Bodoni MT Black", "Bodoni MT Condensed", "Book Antiqua", "Bookman Old Style", "Bradley Hand ITC", "Brush Script MT", "Century Gothic", "Comic Sans MS", "Courier", "Courier New", "MS Sans Serif", "Script", "System", "Times New Roman", "Verdana", "Wide Latin", "Wingdings"]
+		]]></value>
+    </date>	 
+    <date name="AboutDialog">
+      <value>关于WebHtmlEditor</value>
+    </date>
+    <date name="Emot_PageLeftAreaText">
+      <value><![CDATA[页次：{0}/{1}&nbsp;&nbsp;{2}个/页&nbsp;&nbsp;共&nbsp;{3}&nbsp;个&nbsp;&nbsp;&nbsp;]]></value>
+    </date>
+    <date name="Emot_PrevPageText">
+      <value>上页</value>
+    </date>
+    <date name="Emot_NextPageText">
+      <value>下页</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="LinkManager">
+    <date name="Tab1HeaderText">
+      <value>链接管理</value>
+    </date>
+	  <date name="Tab2HeaderText">
+		  <value>锚点管理</value>
+	  </date>
+	  <date name="Tab3HeaderText">
+		  <value>Email管理</value>
+	  </date>
+    <date name="LinkUrl">
+      <value>链接地址:</value>
+    </date>
+    <date name="LinkText">
+      <value>链接文本:</value>
+    </date>
+    <date name="LinkType">
+      <value>链接类型:</value>
+    </date>
+    <date name="Other">
+      <value>other</value>
+    </date>
+    <date name="LinkTarget">
+      <value>链接目标:</value>
+    </date>
+    <date name="Target">
+      <value>Target</value>
+    </date>
+    <date name="LinkTooltip">
+      <value>链接提示:</value>
+    </date>    
+    <date name="OK">
+      <value>确定</value>
+    </date>
+    <date name="Cancel">
+      <value>取消</value>
+    </date>
+	<date name="AnchorText">
+		  <value>锚点:</value>
+	</date>
+	<date name="EmailAddressText">
+	  <value>Email:</value>
+	</date>
+	  <date name="EmailText">
+		  <value>Text:</value>
+	  </date>
+	  <date name="EmailSubject">
+		  <value>Subject:</value>
+	  </date>
+	  <date name="LinkAnchor">
+		  <value>链接锚点:</value>
+	  </date>
+	<date name="Target.options">
+      <value><![CDATA[[["", "Target"],["_blank", "New Window"],["_self", "Same Window"],["_parent", "Parent Window"],["_top", "Browser Window"],["_search", "Search Pane"],["_media", "Media Pane"]]]]></value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>   
+  </ResourcesName>
+  <ResourcesName name="InsertTable">
+    <date name="Tab1HeaderText">
+      <value>设计表格</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>表格属性</value>
+    </date>
+    <date name="Tab3HeaderText">
+      <value>单元格设置</value>
+    </date>	
+    <date name="ImageManager">
+      <value>图片管理</value>
+    </date>
+    <date name="Columns">
+      <value>Columns</value>
+    </date>
+    <date name="ColumnSpan">
+      <value>Column Span</value>
+    </date>
+    <date name="Rows">
+      <value>Rows</value>
+    </date>
+    <date name="RowSpan">
+      <value>Row Span</value>
+    </date>
+    <date name="OK">
+      <value>确定</value>
+    </date>
+    <date name="Cancel">
+      <value>取消</value>
+    </date>
+    <date name="Dimensions">
+      <value>尺寸</value>
+    </date>
+    <date name="Additional">
+      <value>基本设置</value>
+    </date>
+    <date name="Height">
+      <value>高:</value>
+    </date>
+    <date name="Width">
+      <value>宽:</value>
+    </date>
+    <date name="Layout">
+      <value>版面</value>
+    </date>
+    <date name="Alignment">
+      <value>对齐方式:</value>
+    </date>
+    <date name="Background">
+      <value>背景颜色</value>
+    </date>
+    <date name="CellSpacing">
+      <value>间距:</value>
+    </date>
+    <date name="CellPadding">
+      <value>填充:</value>
+    </date>
+    <date name="Border">
+      <value>边框设置</value>
+    </date>
+    <date name="Size">
+      <value>大小：</value>
+    </date>
+    <date name="Frame">
+      <value>Frame:</value>
+    </date>
+    <date name="Id">
+      <value>表格Id:</value>
+    </date>
+    <date name="BackgroundImage">
+      <value>背景图片</value>
+    </date>
+    <date name="AddCustomColor">
+      <value>添加自定义颜色...</value>
+    </date>
+    <date name="PromptColor">
+      <value>请输入自定义的十六进制颜色值:</value>
+    </date>
+    <date name="AddHexColor">
+      <value>添加16进制颜色...</value>
+    </date>
+    <date name="BORDER_SIZE_OVERFLOW">
+      <value>表格边框的大小超出了最大限制</value>
+    </date>
+    <date name="ContentAlignment">
+      <value>对齐方式</value>
+    </date>    
+    <date name="NoWrapping">
+      <value>不换行</value>
+    </date>
+	  <date name="BorderCollapse.Text">
+		  <value>边框样式:</value>
+	  </date>
+	  <date name="BorderCollapse.options">
+		  <value><![CDATA[[["", "None"],["separate", "separate"],["collapse", "collapse"],["inherit", "inherit"]]]]></value>
+	  </date>
+    <date name="InvalidCellWidth">
+      <value>单元格宽度不正确.</value>
+    </date>
+    <date name="InvalidCellHeight">
+      <value>单元格高度不正确.</value>
+    </date>
+    <date name="InvalidTableWidth">
+      <value>表格宽度不正确.</value>
+    </date>
+    <date name="InvalidTableHeight">
+      <value>表格高度不正确.</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="ImageManager">
+    <date name="Tab1HeaderText">
+      <value>浏览文件</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>上传图片</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>扩展名</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>名称</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>大小</value>
+    </date>
+    <date name="ImageURL">
+      <value>图片链接:</value>
+    </date>    
+    <date name="Insert">
+      <value>插入</value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+    <date name="Upload">
+      <value>上传</value>
+    </date>
+    <date name="Directory">
+      <value>目录：</value>
+    </date>
+    <date name="File">
+      <value>文件：</value>
+    </date>
+    <date name="CreateImageWaterMark">
+      <value>创建水印：</value>
+    </date>
+    <date name="CreateImageWaterMarkYes">
+      <value>是</value>
+    </date>
+    <date name="CreateImageWaterMarkNo">
+      <value>否</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>创建目录</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>取消</value>
+    </date>
+    <date name="DeleteFolderMsg">
+      <value>删除文件夹将同时删除文件夹下的所有文件，您确认要删除吗？</value>
+    </date>
+    <date name="DeleteFileMsg">
+      <value>您确认要删除这个文件吗？</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>请选择一个文件</value>
+    </date>
+	  <date name="ThumbnailImageNoFileMsg">
+		  <value>请选择一个文件去创建缩略图!</value>
+	  </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[创建目录的名称不能包含以下字符：\n]]></value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>上传限制：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>总量：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>已用：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>剩余：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>上传类型：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>备注:</strong> 上传单个文件最大不能超过 ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="Width">
+      <value>宽度</value>
+    </date>
+    <date name="Height">
+      <value>高度</value>
+    </date>
+    <date name="Id">
+      <value>Id:</value>
+    </date>
+    <date name="CreateThumbnail">
+      <value>缩略图选项</value>
+    </date>
+    <date name="NewImageName">
+      <value>新图片名称</value>
+    </date>
+    <date name="Create">
+      <value>创建</value>
+    </date>
+    <date name="MessageNoValidDimensions">
+      <value>图片尺寸不正确</value>
+    </date>
+    <date name="LoadingImagePrompt">
+      <value>载入中. 请等待...</value>
+    </date>
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>没有找到上传的表单</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>不允许创建</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>确认要删除这个文件吗?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value>删除这个文件夹的同时会删除文件夹下的所有文件，确认这样操作吗?</value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>没有选择要删除的项</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value>创建目录的名称不能包含以下字符：</value>
+    </date>
+    <date name="ImagePropertiesHeaderTitle">
+      <value>图片属性：</value>
+    </date>
+    <date name="ImagePropertiesTitle">
+      <value>提示：</value>
+    </date>
+    <date name="ImagePropertiesWidth">
+      <value>宽度：</value>
+    </date>
+    <date name="ImagePropertiesHeight">
+      <value>高度：</value>
+    </date>
+    <date name="ImagePropertiesBorder">
+      <value>边框：</value>
+    </date>
+    <date name="ImagePropertiesAlign">
+      <value>对齐方式：</value>
+    </date>
+    <date name="ImagePropertiesAlignDefalt">
+      <value>默认</value>
+    </date>
+    <date name="ImagePropertiesAlignLeft">
+      <value>居左</value>
+    </date>
+    <date name="ImagePropertiesAlignRight">
+      <value>居右</value>
+    </date>
+    <date name="ImagePropertiesAlignTop">
+      <value>顶部</value>
+    </date>
+    <date name="ImagePropertiesAlignMiddle">
+      <value>中部</value>
+    </date>
+    <date name="ImagePropertiesAlignBottom">
+      <value>底部</value>
+    </date>
+    <date name="ImagePropertiesAlignAbsMiddle">
+      <value>绝对居中</value>
+    </date>
+    <date name="ImagePropertiesAlignAbsBottom">
+      <value>绝对底部</value>
+    </date>
+    <date name="ImagePropertiesAlignBaseLine">
+      <value>基线</value>
+    </date>
+    <date name="ImagePropertiesAlignTextTop">
+      <value>文本顶部</value>
+    </date>
+    <date name="ImagePropertiesAlign">
+      <value>对齐方式：</value>
+    </date>
+    <date name="ImagePropertiesVSpace">
+      <value>垂直对齐：</value>
+    </date>
+    <date name="ImagePropertiesHSpace">
+      <value>水平对齐：</value>
+    </date>
+    <date name="ImagePropertiesBgColor">
+      <value>背景颜色：</value>
+    </date>
+    <date name="ImagePropertiesFilter">
+      <value>滤镜：</value>
+    </date>
+    <date name="ImagePropertiesFilterDefault">
+      <value>无</value>
+    </date>
+    <date name="ImagePropertiesFilterOpacity">
+      <value>半透明</value>
+    </date>
+    <date name="ImagePropertiesFilterLineOpacity">
+      <value>线型透明</value>
+    </date>
+    <date name="ImagePropertiesFilterEmitOpacity">
+      <value>放射透明</value>
+    </date>
+    <date name="ImagePropertiesFilterBlur">
+      <value>模糊效果</value>
+    </date>
+    <date name="ImagePropertiesFilterWindBlur">
+      <value>风动模糊</value>
+    </date>
+    <date name="ImagePropertiesFilterRipple">
+      <value>正弦波纹</value>
+    </date>
+    <date name="ImagePropertiesFilterGray">
+      <value>黑白照片</value>
+    </date>
+    <date name="ImagePropertiesFilterWhite">
+      <value>白色透明</value>
+    </date>
+    <date name="ImagePropertiesFilterDropShadow">
+      <value>投射阴影</value>
+    </date>
+    <date name="ImagePropertiesFilterShadow">
+      <value>阴影</value>
+    </date>
+    <date name="ImagePropertiesFilterGlow">
+      <value>发光</value>
+    </date>
+    <date name="ImagePropertiesFilterFlipv">
+      <value>垂直翻转</value>
+    </date>
+    <date name="ImagePropertiesFilterFliph">
+      <value>左右翻转</value>
+    </date>
+    <date name="ImagePropertiesFilterGrays">
+      <value>降低彩色</value>
+    </date>
+    <date name="ImagePropertiesFilterXRay">
+      <value>X光照片</value>
+    </date>
+    <date name="ImagePropertiesFilterInvert">
+      <value>底片</value>
+    </date>
+    <date name="AlertNoValid">
+      <value>文件名称不正确!</value>
+    </date>
+    <date name="ProcessText">
+      <value>...文件载入中...请稍候...</value>
+    </date>
+	<date name="AddCustomColor">
+      <value>添加自定义颜色...</value>
+    </date>
+    <date name="PromptColor">
+      <value>请输入自定义的十六进制颜色值:</value>
+    </date>
+    <date name="AddCustomHexColor">
+      <value>添加16进制颜色...</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="InsertSymbol">
+    <date name="Tab1HeaderText">
+      <value><![CDATA[&nbsp;特&nbsp;殊&nbsp;]]></value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value><![CDATA[&nbsp;标&nbsp;点&nbsp;]]></value>
+    </date>
+    <date name="Tab3HeaderText">
+      <value><![CDATA[&nbsp;数&nbsp;学&nbsp;]]></value>
+    </date>
+    <date name="Tab4HeaderText">
+      <value><![CDATA[&nbsp;单&nbsp;位&nbsp;]]></value>
+    </date>
+    <date name="Tab5HeaderText">
+      <value><![CDATA[&nbsp;数&nbsp;字&nbsp;]]></value>
+    </date>
+    <date name="Tab6HeaderText">
+      <value><![CDATA[&nbsp;拼&nbsp;音&nbsp;]]></value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+    <date name="PreviewTitle">
+      <value>预览</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="FlashManager">
+    <date name="Tab1HeaderText">
+      <value>浏览文件</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>上传Flash</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>扩展名</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>名称</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>大小</value>
+    </date>
+    <date name="FlashURL">
+      <value>Flash链接:</value>
+    </date>    
+    <date name="Insert">
+      <value>插入</value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+    <date name="Upload">
+      <value>上传</value>
+    </date>
+    <date name="Directory">
+      <value>目录：</value>
+    </date>
+    <date name="File">
+      <value>文件：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>创建目录</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>取消</value>
+    </date>
+    <date name="DeleteFolderMsg">
+      <value>删除文件夹将同时删除文件夹下的所有文件，您确认要删除吗？</value>
+    </date>
+    <date name="DeleteFileMsg">
+      <value>您确认要删除这个文件吗？</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>请选择一个文件</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[创建目录的名称不能包含以下字符：\n]]></value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>上传限制：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>总量：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>已用：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>剩余：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>上传类型：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>备注:</strong> 上传单个文件最大不能超过 ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>预览模式</value>
+    </date>
+    <date name="Yes">
+      <value>是</value>
+    </date>
+    <date name="No">
+      <value>否</value>
+    </date>
+    <date name="Width">
+      <value>宽度</value>
+    </date>
+    <date name="Height">
+      <value>高度</value>
+    </date>
+    <date name="Id">
+      <value>Id:</value>
+    </date>
+    <date name="Create">
+      <value>创建</value>
+    </date>
+    <date name="MessageNoValidDimensions">
+      <value>flash尺寸不正确</value>
+    </date>    
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>没有找到上传的表单</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>不允许创建</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>确认要删除这个文件吗?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value>删除这个文件夹的同时会删除文件夹下的所有文件，确认这样操作吗?</value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>没有选择要删除的项</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value>创建目录的名称不能包含以下字符：</value>
+    </date>
+    <date name="ClassID">
+      <value>Class ID:</value>
+    </date>
+    <date name="FlashVersion">
+      <value>Flash Version:</value>
+    </date>
+    <date name="High">
+      <value>High</value>
+    </date>
+    <date name="Medium">
+      <value>Medium</value>
+    </date>
+    <date name="Low">
+      <value>Low</value>
+    </date>
+    <date name="Baseline">
+      <value>Baseline</value>
+    </date>
+    <date name="Bottom">
+      <value>Bottom</value>
+    </date>
+    <date name="Left">
+      <value>Left</value>
+    </date>
+    <date name="Middle">
+      <value>Middle</value>
+    </date>
+    <date name="Right">
+      <value>Right</value>
+    </date>
+    <date name="TextTop">
+      <value>TextTop</value>
+    </date>
+    <date name="Top">
+      <value>Top</value>
+    </date>
+    <date name="LeftTop">
+      <value>Left Top</value>
+    </date>
+    <date name="LeftCenter">
+      <value>Left Center</value>
+    </date>
+    <date name="LeftBottom">
+      <value>Left Bottom</value>
+    </date>
+    <date name="RightTop">
+      <value>Right Top</value>
+    </date>
+    <date name="RightCenter">
+      <value>Right Center</value>
+    </date>
+    <date name="RightBottom">
+      <value>Right Bottom</value>
+    </date>
+    <date name="CenterTop">
+      <value>Center Top</value>
+    </date>
+    <date name="CenterCenter">
+      <value>Center Center</value>
+    </date>
+    <date name="CenterBottom">
+      <value>Center Bottom</value>
+    </date>
+    <date name="NoColor">
+      <value>No Color</value>
+    </date>
+    <date name="Black">
+      <value>Black</value>
+    </date>
+    <date name="Blue">
+      <value>Blue</value>
+    </date>
+    <date name="Green">
+      <value>Green</value>
+    </date>
+    <date name="Orange">
+      <value>Orange</value>
+    </date>
+    <date name="Red">
+      <value>Red</value>
+    </date>
+    <date name="White">
+      <value>White</value>
+    </date>
+    <date name="Yellow">
+      <value>Yellow</value>
+    </date>
+    <date name="NoteClassID">
+      <value><![CDATA[<strong>Note: </strong> If you know the exact Class ID of the flash file, provide it in the respective field. Include the prefix (e.g. \"clsid\":).]]></value>
+    </date>
+    <date name="AlertNoValid">
+      <value>文件名不正确!</value>
+    </date>
+    <date name="AlertWidthHeight">
+      <value>文件的宽度和高度不正确!</value>
+    </date>
+    <date name="AlertClassID">
+      <value>Class ID不正确!</value>
+    </date>
+    <date name="ProcessText">
+      <value>...文件载入中...请稍候...</value>
+    </date>
+
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="MediaManager">
+    <date name="Tab1HeaderText">
+      <value>浏览文件</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>上传多媒体</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>扩展名</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>名称</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>大小</value>
+    </date>
+    <date name="FileURL">
+      <value>多数体链接:</value>
+    </date>    
+    <date name="Insert">
+      <value>插入</value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+    <date name="Upload">
+      <value>上传</value>
+    </date>
+    <date name="Directory">
+      <value>目录：</value>
+    </date>
+    <date name="File">
+      <value>文件：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>创建目录</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>取消</value>
+    </date>
+    <date name="DeleteFolderMsg">
+      <value>删除文件夹将同时删除文件夹下的所有文件，您确认要删除吗？</value>
+    </date>
+    <date name="DeleteFileMsg">
+      <value>您确认要删除这个文件吗？</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>请选择一个文件</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value>创建目录的名称不能包含以下字符：\n</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>上传限制：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>总量：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>已用：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>剩余：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>上传类型：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>备注:</strong> 上传单个文件最大不能超过 ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>预览模式</value>
+    </date>
+    <date name="Width">
+      <value>宽度</value>
+    </date>
+    <date name="Height">
+      <value>高度</value>
+    </date>    
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>没有找到上传的表单</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>不允许创建</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>确认要删除这个文件吗?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value>删除这个文件夹的同时会删除文件夹下的所有文件，确认这样操作吗?</value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>没有选择要删除的项</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value>创建目录的名称不能包含以下字符：</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[创建目录的名称不能包含以下字符：\n]]></value>
+    </date>
+    <date name="Align">
+      <value>对齐方式</value>
+    </date>
+    <date name="Baseline">
+      <value>Baseline</value>
+    </date>
+    <date name="Bottom">
+      <value>Bottom</value>
+    </date>
+    <date name="Left">
+      <value>Left</value>
+    </date>
+    <date name="Middle">
+      <value>Middle</value>
+    </date>
+    <date name="Right">
+      <value>Right</value>
+    </date>
+    <date name="TextTop">
+      <value>TextTop</value>
+    </date>
+    <date name="Top">
+      <value>Top</value>
+    </date>
+    <date name="AlertNoValid">
+      <value>文件名不正确!</value>
+    </date>
+    <date name="ProcessText">
+      <value>...文件载入中...请稍候...</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+	  <date name="Loop.Text">
+		  <value>循环播放</value>
+	  </date>
+	  <date name="Loop.options.true">
+		  <value>是</value>
+	  </date>
+	  <date name="Loop.options.false">
+		  <value>否</value>
+	  </date>
+	  <date name="AutoStart.Text">
+		  <value>自动播放</value>
+	  </date>
+	  <date name="AutoStart.options.true">
+		  <value>是</value>
+	  </date>
+	  <date name="AutoStart.options.false">
+		  <value>否</value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="FileManager">
+    <date name="Tab1HeaderText">
+      <value>浏览其他文件</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>上传其他文件</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>扩展名</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>名称</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>大小</value>
+    </date>
+    <date name="FlashURL">
+      <value>其他文件链接:</value>
+    </date>   
+    <date name="Insert">
+      <value>插入</value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+    <date name="Upload">
+      <value>上传</value>
+    </date>
+    <date name="Directory">
+      <value>目录：</value>
+    </date>
+    <date name="File">
+      <value>文件：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>创建目录</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>取消</value>
+    </date>
+    <date name="DeleteFolderMsg">
+      <value>删除文件夹将同时删除文件夹下的所有文件，您确认要删除吗？</value>
+    </date>
+    <date name="DeleteFileMsg">
+      <value>您确认要删除这个文件吗？</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>请选择一个文件</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[创建目录的名称不能包含以下字符：\n]]></value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>上传限制：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>总量：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>已用：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>剩余：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>上传类型：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>备注:</strong> 上传单个文件最大不能超过 ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>预览模式</value>
+    </date>
+    <date name="Width">
+      <value>宽度</value>
+    </date>
+    <date name="Height">
+      <value>高度</value>
+    </date>    
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>没有找到上传的表单</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>不允许创建</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>确认要删除这个文件吗?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value>删除这个文件夹的同时会删除文件夹下的所有文件，确认这样操作吗?</value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>没有选择要删除的项</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value>创建目录的名称不能包含以下字符：</value>
+    </date>
+    <date name="AlertNoValid">
+      <value>文件名不正确!</value>
+    </date>	
+    <date name="NewOtherFileName">
+      <value>链接文件名称</value>
+    </date>
+    <date name="Tooltip">
+      <value>链接提示</value>
+    </date>
+    <date name="Target">
+      <value>链接目标</value>
+    </date>
+    <date name="ProcessText">
+      <value>...文件载入中...请稍候...</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="TemplateManager">
+    <date name="Tab1HeaderText">
+      <value>浏览模板文件</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>上传其他文件</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>扩展名</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>名称</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>大小</value>
+    </date>
+    <date name="TemplateURL">
+      <value>链接链接:</value>
+    </date>    
+    <date name="Insert">
+      <value>插入</value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+    <date name="Upload">
+      <value>上传</value>
+    </date>
+    <date name="Directory">
+      <value>目录：</value>
+    </date>
+    <date name="File">
+      <value>文件：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>创建目录</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>取消</value>
+    </date>
+    <date name="DeleteFolderMsg">
+      <value>删除文件夹将同时删除文件夹下的所有文件，您确认要删除吗？</value>
+    </date>
+    <date name="DeleteFileMsg">
+      <value>您确认要删除这个文件吗？</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>请选择一个文件</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>上传限制：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>总量：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>已用：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>剩余：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>上传类型：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>备注:</strong> 上传单个文件最大不能超过 ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>预览模式</value>
+    </date>
+    <date name="Width">
+      <value>宽度</value>
+    </date>
+    <date name="Height">
+      <value>高度</value>
+    </date>    
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>没有找到上传的表单</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>不允许创建</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>确认要删除这个文件吗?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value>删除这个文件夹的同时会删除文件夹下的所有文件，确认这样操作吗?</value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>没有选择要删除的项</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value>创建目录的名称不能包含以下字符：</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[创建目录的名称不能包含以下字符：\n]]></value>
+    </date>
+    <date name="Tooltip">
+      <value>提示</value>
+    </date>
+    <date name="Target">
+      <value>目标</value>
+    </date>
+    <date name="ProcessText">
+      <value>...文件载入中...请稍候...</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="ImageMapManager">
+    <date name="Tab1HeaderText">
+      <value>图片热点链接</value>
+    </date>
+    <date name="OK">
+      <value>确定</value>
+    </date>
+    <date name="Cancel">
+      <value>取消</value>
+    </date>	
+
+	  <date name="ImageFieldSet">
+		  <value>图片属性</value>
+	  </date>
+	  <date name="ImageSrc">
+		  <value>图片链接:</value>
+	  </date>
+	  <date name="NewArea">
+		  <value>创建热点</value>
+	  </date>
+	  <date name="RectangleShapeName">
+		  <value>Rectangle</value>
+	  </date>
+	  <date name="CircleShapeName">
+		  <value>Circle</value>
+	  </date>
+	  <date name="PolygonShapeName">
+		  <value>Polygon</value>
+	  </date>
+	  <date name="HowToAdd">
+		  <value>您可以在图片上拖拽创建一个新的热点.</value>
+	  </date>
+	  <date name="AreaFieldSet">
+		  <value>热点属性</value>
+	  </date>
+	  <date name="Left">
+		  <value>Left</value>
+	  </date>
+	  <date name="Top">
+		  <value>Top</value>
+	  </date>
+	  <date name="Width">
+		  <value>Width</value>
+	  </date>
+	  <date name="Height">
+		  <value>Height</value>
+	  </date>
+	  <date name="Url">
+		  <value>Url</value>
+	  </date>
+	  <date name="Target">
+		  <value>Target</value>
+	  </date>
+	  <date name="Target.options">
+		  <value><![CDATA[[["", "Target"],["_blank", "New Window"],["_self", "Same Window"],["_parent", "Parent Window"],["_top", "Browser Window"],["_search", "Search Pane"],["_media", "Media Pane"]]]]></value>
+	  </date>
+	  <date name="Comment">
+		  <value>Comment</value>
+	  </date>
+	  <date name="Update">
+		  <value>更新热点</value>
+	  </date>
+	  <date name="Remove">
+		  <value>移除热点</value>
+	  </date>
+	  <date name="RemoveAll">
+		  <value>移除所有热点</value>
+	  </date>
+	  <date name="AlertInvalidProperties">
+		  <value>不正确的图片热点属性值!</value>
+	  </date>
+	  <date name="AlertDeleteAllAreas">
+		  <value>您确认要删除所有图片热点吗?</value>
+	  </date>
+	  <date name="AlertDeleteArea">
+		  <value>您确认要删除当前图片热点吗?</value>
+	  </date>
+	  <date name="SelectImageAlt">
+		  <value>请在右侧图片属性中选择一张图片,然后可以进行图片热点操作.</value>
+	  </date>
+	  <date name="ShapeAlt">
+		  <value>拖拽图片右下方的热点可以改变热点大小.</value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="SetCellProperties">
+    <date name="Tab1HeaderText">
+      <value>单元格属性</value>
+    </date>
+    <date name="Columns">
+      <value>列</value>
+    </date>
+    <date name="ColumnSpan">
+      <value>Column Span</value>
+    </date>
+    <date name="Rows">
+      <value>行</value>
+    </date>	
+    <date name="ImageManager">
+      <value>图片管理</value>
+    </date>
+    <date name="RowSpan">
+      <value>Row Span</value>
+    </date>
+    <date name="OK">
+      <value>确定</value>
+    </date>
+    <date name="Cancel">
+      <value>取消</value>
+    </date>
+    <date name="Dimensions">
+      <value>尺寸</value>
+    </date>
+    <date name="Height">
+      <value>高度:</value>
+    </date>
+    <date name="Width">
+      <value>宽度:</value>
+    </date>
+    <date name="Layout">
+      <value>布局</value>
+    </date>
+    <date name="Alignment">
+      <value>对齐方式:</value>
+    </date>
+    <date name="Background">
+      <value>背景颜色</value>
+    </date>
+    <date name="CellSpacing">
+      <value>间距:</value>
+    </date>
+    <date name="CellPadding">
+      <value>填充:</value>
+    </date>
+    <date name="Border">
+      <value>边框</value>
+    </date>
+    <date name="Size">
+      <value>大小：</value>
+    </date>
+    <date name="Frame">
+      <value>Frame:</value>
+    </date>
+    <date name="Id">
+      <value>单元格Id:</value>
+    </date>
+    <date name="BackgroundImage">
+      <value>背景图片</value>
+    </date>
+    <date name="AddCustomColor">
+      <value>添加自定义颜色...</value>
+    </date>
+    <date name="PromptColor">
+      <value>请输入自定义的十六进制颜色值:</value>
+    </date>
+    <date name="AddCustomHexColor">
+      <value>添加16进制颜色...</value>
+    </date>
+    <date name="BORDER_SIZE_OVERFLOW">
+      <value>边框大小超过了最大限制</value>
+    </date>
+    <date name="ContentAlignment">
+      <value>内容对齐方式</value>
+    </date>
+    <date name="Horizontal">
+      <value>水平对齐:</value>
+    </date>
+    <date name="Additional">
+      <value>其他</value>
+    </date>
+    <date name="NoWrapping">
+      <value>不换行</value>
+    </date>
+    <date name="InvalidCellWidth">
+      <value>单元格宽度不正确.</value>
+    </date>
+    <date name="InvalidCellHeight">
+      <value>单元格高度不正确.</value>
+    </date>
+    <date name="InvalidTableWidth">
+      <value>表格宽度不正确.</value>
+    </date>
+    <date name="InvalidTableHeight">
+      <value>表格高度不正确.</value>
+    </date>
+  </ResourcesName>
+
+	<ResourcesName name="SetHRProperties">
+		<date name="Tab1HeaderText">
+			<value>水平线设置</value>
+		</date>
+		<date name="Id.Text">
+			<value>Id:</value>
+		</date>
+		<date name="Width.Text">
+			<value>宽:</value>
+		</date>
+		<date name="Height.Text">
+			<value>高:</value>
+		</date>
+		<date name="Color.Text">
+			<value>颜色:</value>
+		</date>
+		<date name="Align.Text">
+			<value>对方方式:</value>
+		</date>
+		<date name="AddCustomColor">
+			<value>添加自定义颜色...</value>
+		</date>
+		<date name="PromptColor">
+			<value>请输入自定义的十六进制颜色值:</value>
+		</date>
+		<date name="AddCustomHexColor">
+			<value>添加16进制颜色...</value>
+		</date>
+		<date name="Ok.Text">
+			<value>确定:</value>
+		</date>
+		<date name="InvalidWidth">
+			<value>水平线宽度不正确.</value>
+		</date>
+		<date name="InvalidHeight">
+			<value>水平线高度不正确.</value>
+		</date>
+		<date name="Close.Text">
+			<value>关闭</value>
+		</date>
+	</ResourcesName>
+  <ResourcesName name="AboutDialog">
+    <date name="Tab1HeaderText">
+      <value>关于 WebHtmlEditor</value>
+    </date>
+    <date name="FreeVersion">
+      <value>免费版</value>
+    </date>
+    <date name="VersionVisit">
+      <value>更多关于此在线文本编辑器的源码和文档，请访问：</value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="CodeHighlighter">
+    <date name="Tab1HeaderText">
+      <value>代码加亮</value>
+    </date>
+    <date name="Button.Ok.Text">
+      <value>转换</value>
+    </date>	  
+    <date name="Button.Cancel.Text">
+      <value>关闭</value>
+    </date>	   
+    <date name="Language.Text">
+      <value>语言：</value>
+    </date>	
+  </ResourcesName>
+  <ResourcesName name="FindAndReplace">
+    <date name="Tab1HeaderText">
+      <value>查找和替换</value>
+    </date>
+    <date name="SearchIn">
+      <value>查找内容:</value>
+    </date>
+    <date name="SearchEntireText">
+      <value>全部内容</value>
+    </date>
+    <date name="SearchSelection">
+      <value>选定的内容</value>
+    </date>
+    <date name="SearchDirection">
+      <value>方向:</value>
+    </date>
+    <date name="MatchCase">
+      <value>区分大小写</value>
+    </date>
+    <date name="WholeWordsOnly">
+      <value>全字匹配</value>
+    </date>
+    <date name="SearchUp">
+      <value>向上</value>
+    </date>
+    <date name="SearchDown">
+      <value>向下</value>
+    </date>
+    <date name="OK">
+      <value>确定</value>
+    </date>
+    <date name="Cancel">
+      <value>取消</value>
+    </date>
+    <date name="SearchCriteriaNotSpecified">
+      <value>没有指定搜索内容</value>
+    </date>
+    <date name="FinishedSearching">
+      <value>WebHtmlEditor 已经搜索到结尾，重新转到文件搜索位置</value>
+    </date>
+    <date name="SearchText">
+      <value>查找内容:</value>
+    </date>
+    <date name="FindNext">
+      <value>下一个</value>
+    </date>
+    <date name="Replace">
+      <value>替换</value>
+    </date>
+    <date name="ReplacementText">
+      <value>替换内容:</value>
+    </date>
+    <date name="ReplaceAll">
+      <value>全部替换</value>
+    </date>
+    <date name="NoSearchTarget">
+      <value>无法找到要搜索的内容</value>
+    </date>
+    <date name="AndHasMade">
+      <value>一共进行了</value>
+    </date>
+    <date name="Replacements">
+      <value>替换.</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="Help">
+    <date name="Tab1HeaderText">
+      <value>帮助</value>
+    </date>
+    <date name="Cancel">
+      <value>取消</value>
+    </date>
+    <date name="Close">
+      <value>关闭</value>
+    </date>
+    <date name="HelpeContent">
+      <value>
+        <![CDATA[
+      <a name=top></a>
+<ul>
+<li><a href="#function">功能概述</a> 
+<li><a href="#face">界面概述</a> 
+<li><a href="#menu">菜单栏使用说明</a> 
+<li><a href="#edit">编辑栏使用说明</a> 
+<li><a href="#state">状态栏使用说明</a> 
+<li><a href="#skill">使用技巧</a> 
+<li><a href="#question">疑难解答</a></li></ul>
+<hr SIZE=1>
+<a name=function></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-大小：12pt">在线编辑器功能概述：</span> 
+<p>所见即所得的在线编辑器。顾名思义，就是能在网络上使用所见即所得的编辑方式进行编辑图文并茂的文章、新闻、讨论贴、通告、记事等多种文字处理应用。其主要特点如果下：</p>
+<ul>
+<li><b>所见即所得</b><br>即通过编辑器编辑的文字、图片等HTML标记输出到页面的效果和编辑时显示的效果一致，让使用者方便地对编辑的内容进行修改、排版等。 
+<li><b>自动转换为HTML代码</b><br>在编辑状态编辑的文字、图片等内容都在后台自动转换为可被浏览器识别的HTML标记语言，使用者更能在代码状态在对代码标记进行修改。 
+<li><b>简单易用</b><br>编辑器的编辑及使用方法与FrontPage、Dreamweaver等著名主页制作软件类似。无需任何HTML语法知识、儍瓜式的操作让即使没有主页制作经验的使用者也能快速上手。 
+<li><b>方便快捷</b><br>使用所见即所得的编辑器能快捷、方便地编辑出效果一流的图文效果，如果使用纯手工编写代码的方法编辑则需要浪费大量时间及精力。</li></ul>
+<hr SIZE=1>
+<a name=face></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-大小：12pt">在线编辑器界面概述：</span> 
+<p>所见即所得的在线编辑器界面主要分为以下三大部分：</p>
+<ul>
+<li><b><a href="#menu">菜单栏</a></b><br>编辑器顶部为菜单栏，主要放置各种编辑功能的选项及按钮图标，使用者只需点击图标或选择相关选项即可实时对编辑栏编辑的内容进行添加或修改、修饰。 
+<li><b><a href="#edit">编辑栏</a></b><br>编辑器中部空白处为编辑栏，主要是供使用者输入及编辑内容所用，同时所编辑的内容全部都是所见即所得，但有部分内容，如活动的图像、文字、电影等在编辑状态下只会呈现静止状态，需使用者转换到预览状态方可真实再现。 
+<li><b><a href="#state">状态栏</a></b><br>编辑器底部为状态栏，主要放置转换编辑器状态的按钮图标，状态共分为：代码状态、编辑状态（默认）、预览状态。具体每种状态的作用请详见帮助中心目录的“状态栏使用说明”。</li></ul>
+<hr SIZE=1>
+<a name=menu></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-大小：12pt">在线编辑器菜单栏使用说明：</span> 
+<p>一、编辑器菜单栏图标功能使用说明如下：</p>
+<ul>
+<li><img src="print.gif" border=0>：打印页面中编辑器的内容。
+<li><img src="FindAndReplace.gif" border=0>：查找或替换编辑区域的内容。 
+<li><img src="bold.gif" border=0>：设置字体样式为粗体。 
+<li><img src="italic.gif" border=0>：设置字体样式为斜体。 
+<li><img src="underline.gif" border=0>：设置字体样式为带下划线。 
+<li><img src="strikethrough.gif" border=0>：设置字体样式为带中划线。 
+<li><img src="superscript.gif" border=0>：设置字体样式为上标。 
+<li><img src="subscript.gif" border=0>：设置字体样式为下标。
+<li><img src="justifyleft.gif" border=0>：设置内容向左对齐。 
+<li><img src="justifycenter.gif" border=0>：设置内容向右对齐。 
+<li><img src="justifyright.gif" border=0>：设置内容向中对齐。 
+<li><img src="justifyfull.gif" border=0>：设置内容两端对齐。 
+<li><img src="insertorderedlist.gif" border=0>：设置内容以编号列表形式排列。 
+<li><img src="insertunorderedlist.GIF" border=0>：设置内容以列表项形式排列。 
+<li><img src="Outdent.GIF" border=0>：减少内容的缩进量。 
+<li><img src="INDENT.GIF" border=0>：增加内容的缩进量。 
+<li><img src="forecolor.gif" border=0>：设置字体的颜色。 
+<li><img src="BackCOLOR.GIF" border=0>：设置字体背景颜色。 
+<li><img src="cut.gif" border=0>：剪切指定内容。 
+<li><img src="copy.gif" border=0>：复制指定内容。 
+<li><img src="paste.gif" border=0>：粘贴剪贴板中的内容。 
+<li><img src="pastetext.gif" border=0>：以纯文本形式粘贴剪贴板中的内容。 
+<li><img src="PasteFromWord.gif" border=0>：粘贴从Word中复制的内容，并去除冗余格式。
+<li><img src="PasteFromWordNoFontsNoSizes.gif" border=0>：粘贴从Word中复制的内容，并去word特有格式和字体相关的格式 。
+<li><img src="PasteAsHtml.gif" border=0>：粘贴HTML代码并保持HTML代码的格式。   
+<li><img src="DELETE.GIF" border=0>：删除指定内容。 
+<li><img src="removeformat.gif" border=0>：移除自定义或指定内容的格式。 
+<li><img src="undo.gif" border=0>：撒消上次操作。 
+<li><img src="redo.gif" border=0>：恢复上次操作。 
+<li><img src="selectall.gif" border=0>：选定所有内容。 
+<li><img src="unselect.gif" border=0>：取消选定的内容。 
+<li><img src="InsertFormElement.gif" border=0>：表单菜单。 
+<li><img src="FormText.gif" border=0>：插入文本输入框。 
+<li><img src="FormTextArea.gif" border=0>：插入文字区。 
+<li><img src="FormRadio.gif" border=0>：插入单选按钮。 
+<li><img src="FormCheckbox.gif" border=0>：插入复选框。 
+<li><img src="FormDropdown.gif" border=0>：插入下拉框。 
+<li><img src="FormButton.gif" border=0>：插入按钮。 
+<li><img src="InsertHorizontalRule.gif" border=0>：插入水平尺。 
+<li><img src="br.gif" border=0>：插入换行符。 
+<li><img src="InsertParagraph.gif" border=0>：插入段落。 
+<li><img src="LinkManager.gif" border=0>：插入或修改超级链接。 
+<li><img src="unlink.gif" border=0>：删除超级链接或标签。 
+<li><img src="ImageMapManager.gif" border=0>：图形热点链接。 
+<li><img src="TableMenu.gif" border=0>：表格菜单。 
+<li><img src="TableInsert.gif" border=0>：插入表格...。 
+<li><img src="TableProp.gif" border=0>：表格属性...。 
+<li><img src="TableCellProp.gif" border=0>：单元格属性...。 
+<li><img src="TableCellSplit.gif" border=0>：拆分单元格...。 
+<li><img src="TableRowProp.gif" border=0>：表格行属性...。 
+<li><img src="TableRowInsertAbove.gif" border=0>：插入行（在上方）。 
+<li><img src="TableRowInsertBelow.gif" border=0>：插入行（在下方）。 
+<li><img src="TableRowMerge.gif" border=0>：合并行（向下方）。 
+<li><img src="TableRowSplit.gif" border=0>：拆分行。 
+<li><img src="TableColInsertLeft.gif" border=0>：插入列（在左侧）。 
+<li><img src="TableColInsertRight.gif" border=0>：插入列（在右侧）。 
+<li><img src="TableColMerge.gif" border=0>：合并列（向右侧）。 
+<li><img src="TableColSplit.gif" border=0>：拆分列。 
+<li><img src="fieldset.gif" border=0>：在指定位置插入或修改栏目框。 
+<li><img src="ImageManager.gif" border=0>：在指定位置插入或修改图片。 
+<li><img src="flashManager.gif" border=0>：在指定位置插入Flash动画。 
+<li><img src="mediaManager.gif" border=0>：在指定位置插入自动播放的媒体文件。 
+<li><img src="fileManager.gif" border=0>：在指定位置插入其它文件。 
+<li><img src="remoteupload.gif" border=0>：远程自动文件获取。 
+<li><img src="InsertExecl.gif" border=0>：在指定位置插入EXCEL表格。 
+<li><img src="InsertSymbol.gif" border=0>：在指定位置插入特殊字符。 
+<li><img src="InsertEmot.gif" border=0>：在指定位置插入表情图片。 
+<li><img src="bgpic.gif" border=0>：指定位置的背景图片管理。  
+<li><img src="date.gif" border=0>：在指定位置插入当前日期。 
+<li><img src="time.gif" border=0>：在指定位置插入当前时间。 
+<li><img src="InsertQuote.gif" border=0>：转换指定内容为引用样式。 
+<li><img src="showborders.gif" border=0>：显示或隐藏指导方针。  
+<li><img src="AbsolutePosition.gif" border=0>：相对或绝对位置设置功能。 
+<li><img src="forward.gif" border=0>：上移一层。 
+<li><img src="backward.gif" border=0>：下移一层。 
+<li><img src="sizeplus.gif" border=0>：增高编辑区。 
+<li><img src="sizeminus.gif" border=0>：减小编辑区。 
+<li><img src="Code_Mode.gif" border=0>：转为代码状态。 
+<li><img src="Edit_Mode.gif" border=0>：转为编辑状态。 
+<li><img src="View_Mode.gif" border=0>：转为预览状态。 
+<li><img src="help.gif" border=0>：查看在线使用帮助。 
+<li><img src="aboutDialog.gif" border=0>：关于编辑器的版权信息。 </ul>
+<p>二、编辑器菜单栏下拉选项功能使用说明如下：</p>
+<ul>
+<li>段落格式：<br>设置文字内容的段落格式，使内容更加条理及便于阅读。 
+<li>特殊字体格式：<br>设置文字内容的特殊格式，包括删除线、飞行文字、移动文字等。 
+<li>选择字体：<br>设置文字内容的字体格式，可用自定义字体功能设置列表中没出列出的字体格式。注：需浏览者操作系统安装有相应字体文件才可正常显示自定义的字体。 
+<li>字号：<br>设置文字内容的大小。共分7种尺寸。。 
+<li>自定义样式：<br>应用自定义的样式。</li> 
+<li>缩放：<br>缩小或放大编辑区内的内容。</li></ul><br><br>
+<p>三、注意事项：</p>
+<ol>
+<li>部分提供修改功能的按键或选项，只需选择原来插入的对象，再按同一按键或选项，即可进行修改。 
+<li>部分提供设置功能的按键或选项，都可以通过再按一次按键或选项来取消前一次的设置。</li></ol>
+<hr SIZE=1>
+<a name=edit></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-大小：12pt">在线编辑器编辑栏使用说明：</span> 
+<ul>
+<li>编辑器编辑栏主要放置供使用者编辑内容的编辑框，若内容超出框架宽度或长度的话，会自动出现滚动条。另外还可通过状态栏的状态转换可转换编辑框的不同编辑状态。</li></ul>
+<hr SIZE=1>
+<a name=state></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-大小：12pt">在线编辑器状态栏使用说明：</span> 
+<p>编辑器状态栏放置有编辑器状态转换栏，共有四种状态可供转换，详细如下：<br><br><img src="Edit_Mode.gif" border="0" alt="" />：编辑状态(默认)，在此状态下所有编辑的内容皆为所见即所得的方式。<br><br><img src="Code_Mode.gif"  border="0" alt="" />：代码状态，在此状态下所有编辑的内容皆以HTML标记源代码方式显示或编辑。<br><br><img src="View_Mode.gif"  border="0" alt="" />：预览状态，在此状态下所有内容皆以不可编辑的页面输出方式显示，可利用此状态预览编辑内容输出后的效果。</p>
+<hr SIZE=1>
+<a name=skill></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-大小：12pt">编辑器使用技巧一览：</span> 
+<ul>
+<li><b>乾坤小挪移</b><br>如果在网络上看到哪篇文章或新闻甚至页面觉得不错的话，可以用鼠标将相应页面内容全部选择起来后，直接拖动或复制到编辑器的编辑框即可，而且原页面上的图片、文字、CSS样式、动态效果等都能原封不动地转移到编辑框，不用修改或添加任何代码。 
+<li><b>巧用插入自动播放媒体功能</b><br>插入自动播放媒体功能可以自动识别各种媒体格式并用相应的播放器在页面自动播放，而且这个功能还能识别图像文件，压缩文件等。大家可以充分利用此功能编辑出更多色声俱全的内容。 
+<li><b>灵活运用预览状态</b><br>编辑内容中带有动态效果、即时播放媒体、GIF动画等活动内容时，编辑状态中只能显示静态的图像或播放器界面，这时只需要将状态转换为预览状态就可以马上看到这些内容的动态实时效果，如果想继续编辑的话，只需再转换到编辑状态即可。</li></ul>
+<hr SIZE=1>
+<a name=question></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-大小：12pt">在线编辑器疑难解答：</span> 
+<p>Q：我不会任何HTML语法及没有任何主页制作经验，能用好这个编辑器吗？<br><br>A：绝对没有任何问题，因为编辑器是完全所见即所得的，所以HTML语法都在后台自动生成。至于使用方面，本编辑器也尽量做到简单易用，相信您能在短时间内学会使用这个功能强大的编辑器的。<br><br><br>Q：与普通文本输入框相比，HTML编辑器有什么优势之处？<br><br>A：最大的优势就是让使用者更方便快捷地编写出各种不同样式及效果的HTML内容，以往普通文本输入框要实现这些HTML效果的内容就需要使用者具备一定的HTML语法或UBB语法，而且编写内容的时候是手工编写代码方式的，除了不直观以外，还经常出现编写好内容并输出后才发现效果不理想等情况。而使用HTML编辑器则完全杜绝了这些情况的发生。<br><br><br>Q：为什么我无法使用编辑器的部分或全部功能？<br><br>A：因为编辑器使用了JAVASCRIPT客户端语言，如果浏览器不支持JAVASCRIPT或关闭了这个功能的话，编辑器就不能正常工作了。另外，编辑器还需要使用者的浏览器版本是IE5.5以上，否则编辑器同样不能正常工作。<br><br><br></p>
+      ]]></value>
+    </date>
+  </ResourcesName>
+</Root>

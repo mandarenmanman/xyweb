@@ -1,0 +1,10 @@
+<Root>
+  <medisList FImgId="1" FImgTitle="营业执照正本" FImgUrl="imageSlide/Certificate/CertificateZZ.JPG" FContacts="" />
+  <medisList FImgId="2" FImgTitle="印刷许可证" FImgUrl="imageSlide/Certificate/CertificateYS.JPG" FContacts="" />
+  <medisList FImgId="3" FImgTitle="9000证书A1" FImgUrl="imageSlide/Certificate/Certificate9000A1.JPG" FContacts="" />
+  <medisList FImgId="4" FImgTitle="9000证书A2" FImgUrl="imageSlide/Certificate/Certificate9000A2.JPG" FContacts="" />
+  <medisList FImgId="5" FImgTitle="UL认证黄卡和PGAA认证证书A1" FImgUrl="imageSlide/Certificate/CertificatePGAA1.JPG" FContacts="" />
+  <medisList FImgId="6" FImgTitle="UL认证黄卡和PGAA认证证书A2" FImgUrl="imageSlide/Certificate/CertificatePGAA2.JPG" FContacts="" />
+  <medisList FImgId="7" FImgTitle="PGJI1" FImgUrl="imageSlide/Certificate/CertificatePGJI22.JPG" FContacts="" />
+  <medisList FImgId="8" FImgTitle="PGJI2" FImgUrl="imageSlide/Certificate/CertificatePGJI23.JPG" FContacts="" />
+</Root>

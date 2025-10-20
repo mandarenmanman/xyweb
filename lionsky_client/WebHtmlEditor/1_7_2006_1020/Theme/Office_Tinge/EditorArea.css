@@ -1,0 +1,51 @@
+a,table,div,span,td,th,input,select
+{
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;	
+	Color:#000000;
+}
+.WheContent, .WheContentBordered
+{
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;	
+	padding:3px;	
+	background-color:White;	
+	background-image: none;
+	margin: 0px;	
+	text-align: left;	
+	scrollbar-face-color: #BACBF4;
+	scrollbar-highlight-color: #FFFFFF;
+	scrollbar-shadow-color: #7E9FD2;
+	scrollbar-3dlight-color: #E6EEFC;
+	scrollbar-arrow-color: #4D6185;
+	scrollbar-track-color: #F7F7F3;
+	scrollbar-darkshadow-color: #C6D1DC;
+	
+}
+
+/* ShowBorder Style */
+.WheContentBordered form
+{
+	 background-color:#afafaf;
+	 border:1px dashed #555555;		 
+}
+.WheContentBordered table
+{
+	border-right: #999999 1px dashed; 
+	border-bottom: #999999 1px dashed;
+}
+
+.WheContentBordered table td
+{
+	padding: 2px;
+	border-top: #999999 1px dashed;	
+	border-left: #999999 1px dashed;	
+}
+
+
+.WheContentBordered div
+{
+	padding: 2px;
+	border-top: #000000 1px dashed;	
+	border-left: #000000 1px dashed;
+}

@@ -1,0 +1,44 @@
+<Root>
+  <medisList pImgId="01" pType="0" pImgTitle="1" pImgUrl="imageSlide/Products/RFID射频识别1.jpg" pContacts="" />
+  <medisList pImgId="02" pType="0" pImgTitle="2" pImgUrl="imageSlide/Products/RFID射频识别2.jpg" pContacts="" />
+  <medisList pImgId="03" pType="0" pImgTitle="3" pImgUrl="imageSlide/Products/RFID射频识别3.jpg" pContacts="" />
+  <medisList pImgId="04" pType="0" pImgTitle="4" pImgUrl="imageSlide/Products/RFID射频识别4.jpg" pContacts="" />
+  <medisList pImgId="05" pType="0" pImgTitle="5" pImgUrl="imageSlide/Products/RFID射频识别5.jpg" pContacts="" />
+
+  <medisList pImgId="06" pType="1" pImgTitle="不干胶机印刷系列-1" pImgUrl="imageSlide/Products/不干胶机印刷系列-1.jpg" pContacts="" />
+  <medisList pImgId="07" pType="1" pImgTitle="不干胶机印刷系列-2" pImgUrl="imageSlide/Products/不干胶机印刷系列-2.jpg" pContacts="" />
+  <medisList pImgId="08" pType="1" pImgTitle="不干胶机印刷系列-3" pImgUrl="imageSlide/Products/不干胶机印刷系列-3.jpg" pContacts="" />
+
+  <medisList pImgId="09" pType="2" pImgTitle="胶印机印刷系列-1" pImgUrl="imageSlide/Products/胶印机印刷系列-1.jpg" pContacts="" />
+  <medisList pImgId="10" pType="2" pImgTitle="胶印机印刷系列-2" pImgUrl="imageSlide/Products/胶印机印刷系列-2.jpg" pContacts="" />
+  <medisList pImgId="11" pType="2" pImgTitle="胶印机印刷系列-3" pImgUrl="imageSlide/Products/胶印机印刷系列-3.jpg" pContacts="" />
+  <medisList pImgId="12" pType="2" pImgTitle="胶印机印刷系列-4" pImgUrl="imageSlide/Products/胶印机印刷系列-4.jpg" pContacts="" />
+
+  <medisList pImgId="13" pType="3" pImgTitle="轮转机印刷系列-1" pImgUrl="imageSlide/Products/轮转机印刷系列-1.jpg" pContacts="" />
+  <medisList pImgId="14" pType="3" pImgTitle="轮转机印刷系列-2" pImgUrl="imageSlide/Products/轮转机印刷系列-2.jpg" pContacts="" />
+  <medisList pImgId="15" pType="3" pImgTitle="轮转机印刷系列-3" pImgUrl="imageSlide/Products/轮转机印刷系列-3.jpg" pContacts="" />
+
+  <medisList pImgId="16" pType="4" pImgTitle="文具系列-1" pImgUrl="imageSlide/Products/文具系列-1.jpg" pContacts="" />
+  <medisList pImgId="17" pType="4" pImgTitle="文具系列-2" pImgUrl="imageSlide/Products/文具系列-2.jpg" pContacts="" />
+  <medisList pImgId="18" pType="4" pImgTitle="日化系列1" pImgUrl="imageSlide/Products/日化系列1.jpg" pContacts="" />
+  <medisList pImgId="19" pType="4" pImgTitle="日化系列2" pImgUrl="imageSlide/Products/日化系列2.jpg" pContacts="" />
+  <medisList pImgId="20" pType="4" pImgTitle="日化系列3" pImgUrl="imageSlide/Products/日化系列3.jpg" pContacts="" />
+  <medisList pImgId="21" pType="4" pImgTitle="日化系列4" pImgUrl="imageSlide/Products/日化系列4.jpg" pContacts="" />
+  <medisList pImgId="22" pType="4" pImgTitle="日化系列5" pImgUrl="imageSlide/Products/日化系列5.jpg" pContacts="" />
+  <medisList pImgId="23" pType="4" pImgTitle="日化系列6" pImgUrl="imageSlide/Products/日化系列6.jpg" pContacts="" />
+
+  <medisList pImgId="24" pType="5" pImgTitle="丝印机印刷系列-1" pImgUrl="imageSlide/Products/丝印机印刷系列-1.jpg" pContacts="" />
+  <medisList pImgId="25" pType="5" pImgTitle="丝印机印刷系列-2" pImgUrl="imageSlide/Products/丝印机印刷系列-2.jpg" pContacts="" />
+  <medisList pImgId="26" pType="5" pImgTitle="丝印机印刷系列-3" pImgUrl="imageSlide/Products/丝印机印刷系列-3.jpg" pContacts="" />
+
+  <medisList pImgId="27" pType="6" pImgTitle="布标机系列" pImgUrl="imageSlide/Products/布标机系列.jpg" pContacts="" />
+  
+  <medisList pImgId="29" pType="7" pImgTitle="麦拉-1" pImgUrl="imageSlide/Products/麦拉-1.jpg" pContacts="" />
+  <medisList pImgId="30" pType="7" pImgTitle="麦拉-2" pImgUrl="imageSlide/Products/麦拉-2.jpg" pContacts="" />
+  <medisList pImgId="31" pType="7" pImgTitle="麦拉-3" pImgUrl="imageSlide/Products/麦拉-3.jpg" pContacts="" />
+
+  <medisList pImgId="32" pType="8" pImgTitle="环保袋-1" pImgUrl="imageSlide/Products/环保袋-1.jpg" pContacts="" />
+  <medisList pImgId="33" pType="8" pImgTitle="环保袋-2" pImgUrl="imageSlide/Products/环保袋-2.jpg" pContacts="" />
+  <medisList pImgId="34" pType="8" pImgTitle="环保袋-3" pImgUrl="imageSlide/Products/环保袋-3.jpg" pContacts="" />
+  <medisList pImgId="35" pType="8" pImgTitle="环保袋-4" pImgUrl="imageSlide/Products/环保袋-4.jpg" pContacts="" />
+</Root>

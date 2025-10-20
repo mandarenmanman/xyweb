@@ -1,0 +1,62 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="CompanyTemplates.Web.AdminC.Admin" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>岚锦科技管理系统</title>
+    <link type="text/css" rel="Stylesheet" href="css/layout.css" />
+    <script type="text/javascript" src="../js/jquery-1.7.2.min.js"></script>
+    <script type="text/javascript" src="css/admin.js"></script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div class="dvTop">
+        <div class="dvImg">
+            <img alt="" src="css/images/logo_up.gif" />
+        </div>
+        <div class="dvTopNotice">
+            <div class="dvTopNoticeIcon">
+                <img alt="" src="css/images/arrow.gif" />
+            </div>
+            <div class="dvNoticeInfo">
+                <span>最新公告：</span>&nbsp;<span id="spNotice">岚锦科技信息公告</span>
+            </div>
+            <div class="dvLogout">
+                <asp:LinkButton runat="server" ID="lbtnLogout" Text="退出登录" OnClick="lbtnLogout_Click"></asp:LinkButton>
+            </div>
+        </div>
+    </div>
+    <div class="dvLeftMenu">
+        <div class="dvLeftMenuList">
+            <a href="#">用户管理</a> <a href="Roles.aspx">类别参数</a> <a href="#">产品管理</a> <a href="#">
+                信息管理</a> <a href="ImgManage.aspx">图片管理</a>
+        </div>
+    </div>
+    <div class="dvMid">
+        <div onclick="switchSysBar()" style="margin-top: 300px;">
+            <span title="关闭/打开左栏">
+                <img alt="" src="css/images/right.gif" />
+            </span>
+        </div>
+    </div>
+    <div class="dvMainContain">
+        <asp:ContentPlaceHolder ID="cphMain" runat="server">
+        </asp:ContentPlaceHolder>
+    </div>
+    <div class="dvFoot">
+        <div class="dvFootInfoL">
+            Copyright Right &copy; 2013 Powered By LJ Version 1.0
+        </div>
+        <div class="dvFootInfoR">
+            岚锦科技提醒您现在是:
+            <script type="text/javascript">
+                var myDate = new Date();
+                document.write(myDate.toLocaleDateString());
+            </script>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

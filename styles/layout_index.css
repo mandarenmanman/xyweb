@@ -1,0 +1,600 @@
+@charset "utf-8";
+*
+{
+	margin:0;
+	padding:0;
+}
+#box_root
+{
+	text-align: left;
+	margin-left: auto;
+	margin-right: auto;
+}
+#box_header
+{
+	width: 100%;
+}
+#box_banner
+{
+	width: 100%;
+}
+#box_header_top
+{
+	width: 100%;
+	clear: both;
+}
+#box_header_top .columnSpace
+{
+	padding-bottom: 0px;
+	padding-left: 0px;
+	padding-right: 0px;
+	padding-top: 0px;
+}
+#box_logo
+{
+	width: 25%;
+	float: left;
+}
+#box_seach
+{
+	width: 74%;
+	float: right;
+}
+#box_column
+{
+	width: 100%;
+	clear: both;
+	overflow: hidden;
+}
+#box_main
+{
+	margin-top: 0px;
+	width: 100%;
+	margin-left: auto;
+	clear: both;
+	margin-right: auto;
+}
+#box_left .columnSpace
+{
+}
+#box_new_list
+{
+	width: 19%;
+	float: left;
+}
+#adv_picture
+{
+	margin: 0px 10px;
+	width: 51%;
+	float: left;
+}
+#box_new_products
+{
+	width: 27%;
+	float: right;
+}
+#box_productsBrandCategory
+{
+	text-align: left;
+	width: 70%;
+	float: left;
+}
+#box_Products_ranking
+{
+	width: 27%;
+	float: right;
+	margin-left: 20px;
+}
+#box_adBanner
+{
+	clear: both;
+}
+#box_questionnaire_survey
+{
+	width: 19%;
+	float: left;
+}
+#box_questionnaire_survey #box_ad1
+{
+	width: 100%;
+	height: 60px;
+}
+#box_Products_list
+{
+	margin: 0px 10px;
+	width: 51%;
+	float: left;
+}
+#box_news_ranking
+{
+	text-align: left;
+	width: 27%;
+	float: right;
+}
+#box_productsBrand_list
+{
+	width: 100%;
+	clear: both;
+}
+#box_adv_text
+{
+	width: 100%;
+	clear: both;
+}
+#box_adv_picture
+{
+	width: 100%;
+	clear: both;
+}
+#box_footer
+{
+	margin: 0px auto;
+	width: 100%;
+	clear: both;
+	padding-top: 5px;
+}
+#box_middle
+{
+	width: 422px;
+	float: left;
+	margin-left: 20px;
+}
+#box_right
+{
+	width: 220px;
+	float: right;
+	margin-right: 10px;
+	_margin-right: 0;
+}
+#box_news
+{
+	width: 100%;
+	display: inline-block;
+	float: none;
+}
+#box_products
+{
+	margin-top: 0px;
+	width: 100%;
+	float: none;
+	clear: both;
+}
+#box_header_sub1
+{
+	width: 100%;
+	background: url(/images/i_04.gif) repeat-x left top;
+}
+#dvTopMenu
+{
+	width: 100%;
+	background: url(/images/i_12.gif) repeat-x left bottom;
+	height: 48px;
+	border-top: #eee 10px solid;
+}
+.dvSlide
+{
+	height:345px;
+}
+#box_header_sub3
+{
+	width: 100%;
+}
+.dvLogo
+{
+	width: 452px;
+	height: 54px;
+	float: left;
+	margin:10px 0 0 60px;
+}
+#dvTopList
+{
+	width: 380px;
+	float: right;
+}
+#dvTopMenuList
+{
+	width: 770px;
+	float: left;
+}
+#dvSearch
+{
+	width: 215px;
+	float: right;
+}
+#box_main_sub1
+{
+	width: 100%;
+	background: url(/images/i_28.gif) repeat-x left top;
+}
+#box_main_sub1_left
+{
+	background: url(/images/i_24.gif) no-repeat left top;
+}
+#box_main_sub1_left
+{
+	background: url(/images/i_29.gif) no-repeat right top;
+}
+#box_main_sub2
+{
+	border-left: #e6e6e6 1px solid;
+	width: 99.7%;
+	border-right: #e6e6e6 1px solid;
+	overflow: hidden;
+}
+#box_main_sub3
+{
+	width: 100%;
+	background-color:#0065ad;
+}
+#box_main_sub4
+{
+	background-image: url(/images/i_56.gif);
+	margin-top: 10px;
+	width: 100%;
+	background-repeat: no-repeat;
+	background-position: left top;
+}
+#dvFootInfoL
+{
+	width: 305px;
+	float: left;
+	margin-right: 10px;
+}
+.box_title
+{
+	line-height: 43px;
+	font-family: "微软雅黑" , "yahei" , "幼圆" , "宋体";
+	height: 43px;
+	color: #000;
+	font-size: 16px;
+}
+
+.box_title a
+{
+	color: #FF0000;
+	font-family: "微软雅黑" , "yahei" , "幼圆" , "宋体";
+	font-size: 16px;
+}
+
+#dvFootInfoM
+{
+	width: 335px;
+	float: left;
+}
+#dvFootInfoR
+{
+	width: 325px;
+	float: right;
+}
+
+.tbHead
+{
+	text-align: center;
+	color: #666;
+	font-size: 12px;
+	margin-right: 15px;
+	float: right;
+}
+
+.tbHead td
+{
+	text-align: right;
+	background-image: url(/Images/line_dian.gif);
+	background-repeat: no-repeat;
+	background-position: right bottom;
+}
+
+#box_main_sub1_right p
+{
+	line-height: 48px;
+	margin: 0px;
+	padding:0 10px;
+	font-family: '微软雅黑' , 'yahei' , '幼圆' , '宋体';
+	color: #fff;
+	font-size: 14px;
+}
+
+.tbMiddleInfo
+{
+	color: #8ed6f4;
+	font-size: 12px;
+	width: 100%;
+	padding-top:10px;
+}
+
+.tdMiddleInfo
+{
+	line-height: 20px;
+	border-right: #71a8bf 1px solid;
+	text-align: left;
+	width:19%;
+}
+
+.tdMiddleInfo div
+{
+	margin: 0px auto;
+	width: 150px;
+}
+
+.tdMiddleInfo a
+{
+	color: #8ed6f4;
+}
+
+.tdMiddleInfo strong
+{
+	color: #fff;
+	font-size: 13px;
+	font-weight: bold;
+}
+.dvFootInfoLContacts
+{
+	width: 275px;
+	padding: 5px 15px;
+	margin: 5px auto;
+	background: #ebebeb;
+	min-height: 220px;
+}
+
+.dvFootInfoMContacts
+{
+	width: 305px;
+	padding: 5px 15px;
+	margin: 5px auto;
+	background: #ebebeb;
+	min-height: 220px;
+}
+
+.dvFootInfoRContacts
+{
+	width: 295px;
+	padding: 5px 15px;
+	margin: 5px auto;
+	background: #ebebeb;
+	min-height: 220px;
+}
+
+.spFootInfoR
+{
+	font-size: 16pt;
+	font-family: 华文新魏,tahoma,arial,宋体,sans-serif;
+	line-height: 2em;
+	margin-top: 0em;
+	text-indent: 0em;
+	margin-bottom: 0em;
+	letter-spacing: 0em;
+}
+.tbFootInfoR
+{
+	width: 98%;
+	font-family: arial, helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+}
+
+.tdFootInfoR_r
+{
+	width: 5%;
+	height: 38px;
+	line-height: 2em;
+	margin-top: 0em;
+	text-indent: 0em;
+	margin-bottom: 0em;
+	letter-spacing: 0em;
+}
+.tdFootInfoR_l
+{
+	width: 95%;
+	height: 38px;
+	line-height: 2em;
+	margin-top: 0em;
+	text-indent: 0em;
+	margin-bottom: 0em;
+	letter-spacing: 0em;
+}
+
+.tbFoot
+{
+	width: 100%;
+	font-size: 12px;
+}
+
+.ulNews
+{
+	padding-left: 20px;
+}
+.liNews
+{
+	list-style-type: none;
+	padding-top:10px;
+}
+.liNews a
+{
+	background: url("/images/ico_6.gif") no-repeat scroll 10px center transparent;
+    border-bottom: 1px dashed #CCCCCC;
+    color: #000000;
+    display: block;
+    margin: 0;
+    width: 94%;
+    text-align:left;
+    padding-left:30px;
+}
+.liNews a:hover
+{
+	color: #ff6600;
+}
+
+.dvMainList
+{
+	width: 200px;
+	margin-top: 10px;
+	float: left;
+}
+.dvMenuList
+{
+	width: 100%;
+}
+.dvTopImg
+{
+	width: 100%;
+	background: url(/Images/border-topl.gif) no-repeat scroll left top transparent;
+	font-size: 0;
+	height: 6px;
+	line-height: 0;
+}
+.dvTopImgR
+{
+	background-image: url("/images/border-topr.gif");
+	background-position: right top;
+	background-repeat: no-repeat;
+	font-size: 0;
+	height: 6px;
+	line-height: 0;
+}
+.dvContants_LInfo
+{
+	background: url("/images/border-midl.gif") repeat-y scroll left top #FFFFFF;
+	width: 99.5%;
+}
+.dvContants_LInfoR
+{
+	background: url("/images/border-midr.gif") repeat-y scroll right top #FFFFFF;
+	margin: 0;
+	padding: 0;
+	width: 100%;
+}
+.dvBottomImg
+{
+	width: 100%;
+	background: url(/Images/border-footerl.gif) no-repeat scroll left bottom transparent;
+	font-size: 0;
+	height: 6px;
+}
+
+.dvBottomImgR
+{
+	background: url("/images/border-footerr.gif") no-repeat scroll right bottom transparent;
+	font-size: 0;
+	height: 6px;
+	margin-bottom: 10px;
+}
+
+.dvMediaList
+{
+	width: 100%;
+}
+
+.dvMain
+{
+	margin-top: 10px;
+	width: 775px;
+	float: right;
+}
+.dvRep
+{
+	padding: 5px;
+}
+
+.dvMainContants
+{
+	padding: 0 10px 10px;
+}
+
+.liMenuList a
+{
+	background: url("/images/dian.gif") no-repeat scroll 24px center transparent;
+	border-bottom: 1px dashed #CCCCCC;
+	color: #000000;
+	display: block;
+	height: 30px;
+	line-height: 30px;
+	margin: 0;
+	text-align: center;
+	text-decoration: none;
+	width: 100%;
+}
+.liMenuList a:hover
+{
+	color: #ff6600;
+}
+.liNewsList a
+{
+	background: url("/images/dian.gif") no-repeat scroll 5px center transparent;
+	border-bottom: 1px dashed #CCCCCC;
+	color: #000000;
+	display: block;
+	height: 30px;
+	line-height: 30px;
+	margin: 0;
+	text-align: left;
+	text-decoration: none;
+	width: 90%;
+	padding-left: 15px;
+	text-decoration: none;
+}
+.liNewsList a:hover
+{
+	text-decoration: underline;
+}
+
+
+.dvMainTopMapSite
+{
+	color: #666666;
+	float: right;
+	padding-top: 10px;
+	text-align: right;
+	width: 50%;
+}
+
+.dvMainTopMapTitle
+{
+	border-bottom: 1px solid #CCCCCC;
+	margin-bottom: 10px;
+}
+.spTitle
+{
+	font-family: "微软雅黑" , "yahei" , "幼园" , "宋体";
+	font-size: 18px;
+	font-weight: normal;
+	line-height: 40px;
+	margin: 0;
+	overflow: hidden;
+	padding: 0;
+	text-align: left;
+	width: 100%;
+	word-break: break-all;
+}
+
+.dvPirobox
+{
+	overflow: hidden;
+}
+
+.ulImgList
+{
+}
+.liImgList
+{
+	float: left;
+}
+.dvSub3Foot
+{
+	background: url("/images/i_54.gif") no-repeat scroll center bottom transparent;
+    width: 100%;
+    height:10px;
+}
+.tdNewsInfo a
+{
+	text-decoration:none;
+}
+.tdNewsInfo a:hover
+{
+	text-decoration:none;
+}
+.dvMainContactInfo td
+{
+	vertical-align: top;
+	padding-top: 20px;
+}
+

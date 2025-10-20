@@ -1,0 +1,701 @@
+﻿
+
+/* Table Wrapper styles */
+.WHETableWrapperResizeSpan
+{
+	cursor : default;	
+	border : 3px solid #cccccc;
+}
+
+.WHETableWrapper
+{
+	border:1px solid #979797;
+	border-top: 1px solid #696969;
+	background-color:#EFEFDE;
+	font-size:0px;
+}
+
+.WHETableWrapperHeaderLeft 
+{
+	background: url(Images/CssImges/DialogueHeaderLeft.gif); 
+	width:9px;
+} 
+.WHETableWrapperHeaderCenter 
+{		
+	text-align: left;
+	height:27px;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	background: url(Images/CssImges/dialogueHeaderCenter.gif); 
+	background-repeat: repeat-x;
+} 
+.WHEWindowHeader
+{
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	font-weight: bold;
+	color: #7D7D62;
+	height: 27px;
+	vertical-align: middle;
+	padding-top: 5px;
+	padding-left: 10px;	
+	cursor:default;	
+	width:100%;
+	display:inline;
+}
+.WHETableWrapperHeaderRight 
+{
+	background-color: #ACC2E7;
+	width:1px;
+} 
+
+.WHETableWrapperBodyLeft 
+{
+	width:0px;
+} 
+.WHETableWrapperBodyCenter 
+{	
+	width:100%;
+	height:100%;
+} 
+.WHETableWrapperBodyRight 
+{
+	width:0px;
+} 
+
+.WHETableWrapperFooterLeft 
+{
+	background-repeat: no-repeat; 
+	height: 13px;
+	font-size: 0px;
+	width: 0px;
+	border-bottom: 1px solid #B4B4B4;
+} 
+
+.WHETableWrapperFooterCenter 
+{
+	width:100%;
+	height: 13px;
+	font-size: 0px;
+	line-height:0px;
+	border-bottom: 1px solid #B4B4B4;
+} 
+.WHETableWrapperFooterRight 
+{
+	font-size: 0px;
+	width: 14px;
+	height: 13px;
+	line-height:0px;
+	cursor:nw-resize;
+	background-image: url(Images/CssImges/footerResize.gif);
+	background-repeat: no-repeat;
+	border-bottom: 1px solid #B4B4B4;
+} 
+
+.WHETableWrapperFooterRightOver 
+{
+	width:0px;
+	height:0px;
+	font-size: 0px;
+	line-height:0px;
+	cursor:nw-resize;
+}
+
+.WHEWindowButtonClose
+{		
+	cursor:pointer;
+	background-image: url(Images/CssImges/dialogueHeaderClose.gif);
+	width:19px;	
+	height:27px;
+	display:block;
+}
+
+.WHEWindowButtonPinOff
+{
+	cursor:pointer;
+	background-image: url(Images/CssImges/dialogueHeaderPinOff.gif);
+	width:16px;	
+	height:27px;
+	display:block;
+}
+.WHEWindowButtonPinOn
+{
+	cursor:pointer;
+	background-image: url(Images/CssImges/dialogueHeaderPinOn.gif);
+	width:16px;	
+	height:27px;
+	display:block;
+}
+
+/*body*/
+body.WHEDropdownMenu div.ContentElement
+{	
+	border:1px solid #808080;
+	background-color: white;
+	scrollbar-face-color: #BACBF4;
+	scrollbar-highlight-color: #FFFFFF;
+	scrollbar-shadow-color: #7E9FD2;
+	scrollbar-3dlight-color: #E6EEFC;
+	scrollbar-arrow-color: #4D6185;
+	scrollbar-track-color: #F7F7F3;
+	scrollbar-darkshadow-color: #C6D1DC;	
+	
+}
+body.WHEDropdownMenuNonScrollable div.ContentElement
+{	
+	border:1px solid #808080;
+	background-color: #EFEFDE;
+	scrollbar-face-color: #BACBF4;
+	scrollbar-highlight-color: #FFFFFF;
+	scrollbar-shadow-color: #7E9FD2;
+	scrollbar-3dlight-color: #E6EEFC;
+	scrollbar-arrow-color: #4D6185;
+	scrollbar-track-color: #F7F7F3;
+	scrollbar-darkshadow-color: #C6D1DC;
+
+}
+table.WheWrapperTable
+{
+	border:#B2B292 1px solid;
+	background-color: #EFEFDE;
+	padding: 2px !important;
+	padding: 1px;
+}
+
+.WheWrapperTable .FooterRight 
+{
+	font-size: 0px;
+	width: 14px;
+	height: 13px;
+	line-height:0px;
+	cursor:nw-resize;
+	background-image: url(Images/CssImges/footerResize.gif);
+	background-repeat: no-repeat;
+}
+
+
+.WheWrapperTable .WheDockingZone
+{
+	border:1px solid #9FBDDC;	
+	font-size:0px;	
+}
+
+table.WheWrapperTable td.WheContentContainer
+{
+	border:1px solid #9FBDDC;	
+}
+.WheWrapperTable .ToolBarButtonLeft
+{
+	background-color:#4282BD;	
+	height: 26px;
+	padding:0px;
+	margin:0px;
+	width:1px;
+	font-size: 1px;	
+}
+/* 分隔栏的样式 */
+.SepVertical
+{
+	width:3px;
+	font-size:1px;	
+	background-image: url(Images/CssImges/Separator.gif);
+	background-position:center;
+	background-repeat:no-repeat;
+}
+
+.SepHorizontal
+{
+	font-size:1px;
+	height:3px;	
+	background-image: url(Images/CssImges/SeparatorHorizontal.gif);
+	background-position:center;
+	background-repeat:no-repeat;
+}
+.WheWrapperTable .ToolBarButtonRight
+{
+	background-color:#9CBEDE;
+	height: 26px;
+	padding:0px;
+	margin:0px;
+	width:1px;
+}
+
+.WheWrapperTable textarea.WheTextArea 
+{
+	border: #808080 1px solid;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	background-color: white;
+	color: #000080;
+	scrollbar-face-color: #BACBF4;
+	scrollbar-highlight-color: #FFFFFF;
+	scrollbar-shadow-color: #7E9FD2;
+	scrollbar-3dlight-color: #E6EEFC;
+	scrollbar-arrow-color: #4D6185;
+	scrollbar-track-color: #F7F7F3;
+	scrollbar-darkshadow-color: #C6D1DC;	
+} 
+
+.WheWrapperTable td.ModeButtonOff 
+{
+	border:1px outset;
+	cursor:pointer;
+}
+.WheWrapperTable td.ModeButtonOn 
+{
+	border:1px inset;
+	background-color: #EEEEEE;
+}
+.WHEToolLongOff
+{		
+	background-color: #EFEFDE;
+	border: #EFEFDE 1px solid;
+}
+
+.WHEToolLongOn
+{
+	background-color: #EFEFDE;
+	border: #EFEFDE 1px solid;
+}
+
+.WHEToolLongOnOver,.WHEToolLongOffOver
+{
+	background-color: #C9D3EF;
+	border: #255DF3	1px solid;
+}
+
+.WHEToolLongDisabled
+{
+	background-color: #EFEFDE;
+	filter:alpha(opacity=50);
+	-moz-opacity:0.5;
+	opacity: 0.5;
+	margin: 1px;
+}
+.WHEToolOn
+{
+	background-color: #C9D3EF;
+	border: #255DF3	1px solid;
+}
+.WHEToolOnOver
+{
+	background-color: #C9D3EF;
+	border: #255DF3	1px solid;
+}
+.WHEToolOff
+{
+	background-color: #EFEFDE;
+	border: 1px solid #EFEFDE;
+}
+
+.WHEToolOffOver
+{
+	background-color: #C9D3EF;
+	border: #255DF3	1px solid;
+}
+
+.WHEToolbarHorizontal 
+{
+	background-color: #EFEFDE;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;	
+	height: 24px;
+}
+
+.WHEToolbarVertical 
+{
+	background-color: #EFEFDE;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	border-bottom : 1px solid  #D3E5FA;	
+	border-left : 1px solid  #D3E5FA;
+	border-right : 1px solid  #D3E5FA;
+	width: 24px;
+}
+
+.WHEAutoDockButton
+{
+	cursor:pointer;
+	background-image: url(Images/CssImges/AutoDockButton.gif);
+	background-repeat: no-repeat;
+	width:8px;	
+	height:9px;	
+	margin-right: 3px;
+	border:0px;
+	float: right;
+}
+
+.DragHandleHorizontal
+{
+	cursor:move;
+	background-image: url(Images/CssImges/dragHandle.gif);
+	background-repeat: no-repeat;
+	background-position: center;
+	width:10px;
+}
+
+.DragHandleVertical
+{
+	cursor:move;
+	background-image: url(Images/CssImges/dragHandleVertical.gif);
+	background-repeat: no-repeat;
+	background-position: center;
+	height:10px;
+}
+.WHEDropDownOff
+{
+	cursor:default;
+	background-color:white;
+	border:1px solid #A6A6A6;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;	
+}
+
+.WHEDropDownOn, .WHEDropDownOffOver
+{
+	cursor:default;
+	background-color:white;
+	border:1px solid #0A246A;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;	
+}
+
+.WHEDropDownDisabled
+{
+	cursor:default;
+	background-color:#cccccc;
+	border:1px solid #0A246A;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;		
+}
+.WHEDropDownFont
+{	
+	background-color:#FFFFFF;
+}
+.WHEDropDownFont td
+{
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	border: 1px solid #FFFFFF;
+	padding: 0px 1px 0px 1px;	
+}
+
+.WHEDropDownFont td.Over
+{	
+	border:1px solid #0A246A;
+	cursor:pointer;
+	cursor:default;
+}
+.WHEDropDownTable
+{
+	background-color:#ffffff;	
+}
+.WHEDropDownTable td
+{	
+	border:1px solid #AAAAAA;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;	
+	color:#000000;
+}
+
+.WHEDropDownTable td.Over
+{
+	border:1px solid #0A246A;	
+}
+
+/* Emot Table Picker Style */
+.WHEEmotTablePicker
+{	
+	background-color: #EFEFDE;
+	cursor:default;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+}
+.WHEEmotTablePicker td
+{
+	border: 1px solid #EEF3FA;
+}
+
+.WHEEmotTablePicker td.Over
+{
+	border: 1px solid #316AC5;
+	background-color: #C9D3EF;
+}
+
+.WHEEmotTablePicker .WHEEmotTableImagePanel
+{
+	background-color: #EFEFDE;
+	border:1px solid #C5D3ED;
+	height:25px;
+	width:25px;
+	text-align:center;
+}
+
+/* Alignment selector */
+.AlignmentSelectorTable
+{
+	background-color:#EFEFDE;
+	border: 1px solid #7F9DB9;
+	cursor:default;
+}
+
+.AlignmentSelectorTable TD
+{	
+	border:1px solid #EEF3FA;
+	text-align:center;
+}
+
+.AlignmentSelectorTable TD.Over
+{
+	text-align:center;
+	background-color:#C9D3EF;
+	border:1px solid #316AC5;
+} 
+/* Color Picker */
+.WheColorPicker
+{	
+	background-color: #EFEFDE;
+	cursor:default;	
+	margin:1px;
+}
+.WheColorPicker td
+{
+	border:1px solid #255DF3;
+	background-color: #EFEFDE;
+	width:14px;
+	height: 14px;
+	text-align:center;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+}
+
+.WheColorPicker td.Over
+{
+	border:1px solid #808080;
+	background-color:#D3E5FA;
+}
+
+.WheColorPicker td div, .WheColorPicker td span
+{
+	border: 1px solid #808080;
+	background-color:#D3E5FA;
+	width: 12px;
+	height: 12px;
+	font-size:6px;
+}
+/* Table Picker */
+.WHETablePicker
+{	
+	background-color: #EFEFDE;
+	cursor:default;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;	
+}
+.WHETablePicker td
+{
+	border:1px solid #000000;
+	background-color:#FFFFFF;	
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+}
+
+.WHETablePicker td.Over
+{
+	background-color: #C9D3EF;
+	color:#ffffff;
+}
+
+.WHETablePicker .Wizard
+{
+	border:1px solid #AAAAAA;
+	background-color: #EFEFDE;
+	cursor:default;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	text-align:center;
+}
+
+.WHETablePicker .WizardOver
+{
+	border:1px solid #000080;
+	background-color: #C9D3EF;
+	cursor:default;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	text-align:center;
+}
+
+.WHETablePicker td.Counter
+{
+	text-align:center;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	background-color: #EFEFDE;
+	border:none;
+}
+
+.WHETablePickerToolTable
+{	
+	vertical-align:top;	
+	text-align: left;
+	padding-left:2px;
+	padding-bottom:2px; 
+}
+.WHEToolText
+{	
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	margin-left:2px;
+	margin-right:2px;
+}
+/* Module Area */
+.WHEModuleTable
+{	
+	background-color: #EFEFDE;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	color:#333333;
+	text-align:left;
+}
+
+.WHEModule
+{	
+	color:#333333;
+	width:100%;
+	height:100%;
+	padding-top: 2px;
+}
+
+.WHEModule a.Dom, a.Dom:visited, a.Dom:active, a.Dom:link
+{
+	text-decoration:none;		
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	padding:1px 2px 1px 2px;	
+	color:#3333cc;
+}
+
+.WHEModule a.Dom:hover
+{	
+	background-color: #EFEFDE;
+}
+
+.WHEModule a.DomSelected
+{
+	padding:0px 2px 0px 2px; 
+	text-decoration:none;
+	border:1px solid #255DF3;
+	background-color: #EFEFDE;
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	font-weight:bold;
+	color: #333333;
+}
+/* TextBox styles */
+input.WHETextBox
+{
+	padding-left:2px;
+	border: 1px solid #4D6185; 
+	font: menu;
+	font-size: 12px; 
+	margin:1px;	 
+}
+input.WHETextBoxDisabled
+{
+	background-color: transparent;
+	color: #080808;
+	font:normal 11px Tahoma;
+	border:0px solid red;
+}
+/* PropertyControl */
+.PropertyControl
+{
+	background-color: white;
+}
+
+.PropertyControl td
+{	
+	font-family:Arial, Verdana,Tahoma;
+	font-size: 9pt;
+	margin-left:2px;
+	margin-right:2px;
+	background-color: #EFEFDE;  
+}
+/* Context Menu */
+.WheContextMenu
+{
+	background-color: #EFEFDE;     
+	background-image: url(Images/CssImges/ContextMenuVerticalBg.gif);
+	background-repeat:repeat-y;
+}
+
+.WheContextMenuLogo
+{    
+	background-image: url(Images/CssImges/contextmenu.gif);
+	background-repeat:repeat-y;
+	background-position: center;
+	width:25px;
+}
+.WheContextMenuSepHorizontal
+{
+	font-size:1px;
+	height:3px;	
+	background-image: url(Images/CssImges/ContextMenuHorizontal.gif);
+	background-position: center;
+	background-repeat:repeat-x;
+}
+
+/* Docking Style */
+.WheDockableObjectTitleBar
+{
+	text-align: left;
+	height:27px;
+	font-family:Arial, Verdana,Tahoma;
+	color: #7D7D62;
+	background: url(Images/CssImges/dialogueHeaderCenter.gif); 
+	background-repeat: repeat-x;
+}
+.WheDockableObjectCommandButton
+{
+	cursor:pointer;
+	background-image: url(Images/CssImges/AutoDockButton.gif);
+	background-repeat: no-repeat;
+	width:8px;	
+	height:9px;	
+	margin-right: 3px;
+	border:0px;
+}
+.WheDragHelper
+{
+	background-color: #cccccc;
+	border:1px dashed gray;	
+	margin:0px;
+	padding:0px;
+}
+.WheDragHelperTooltip
+{
+	border: 1px solid black;
+	padding: 2px 2px 2px 2px;
+	background-color: infobackground;
+	font-family:Arial, Verdana,Tahoma;
+	font-size:9pt;
+}
+/* Fixed Toolbar Style */
+.WHEFixedMozilla
+{
+	border:1px solid #808080;
+	width:100%;	
+	background-color: #EFEFDE;	
+	position:fixed !important;
+	top:0px !important;
+	left:0px !important;
+}
+
+.WHEFixedIE {	
+	position:absolute;
+	left: expression( ignoreMe2 = document.documentElement.scrollLeft ? document.documentElement.scrollLeft : document.body.scrollLeft  + 'px');
+	top: expression(  ignoreMe = document.documentElement.scrollTop ? document.documentElement.scrollTop : document.body.scrollTop  + 'px');
+	background-color: #EFEFDE;
+	border:1px solid #808080;
+	width:100%;	
+}

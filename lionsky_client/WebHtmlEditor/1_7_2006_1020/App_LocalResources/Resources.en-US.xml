@@ -1,0 +1,1993 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Root>
+  <ResourcesName name="BaseEditor">
+    <date name="CODE_MODE">
+      <value>Code Mode</value>
+    </date>
+    <date name="EDIT_MODE">
+      <value>Edit Mode</value>
+    </date>
+    <date name="VIEW_MODE">
+      <value>View Mode</value>
+    </date>
+    <date name="ChangeSizeMinish">
+      <value>Decrease the editing window</value>
+    </date>
+    <date name="ChangeSizeHeighten">
+      <value>Enlarge the editing window</value>
+    </date>
+    <date name="Typing">
+      <value>Typing...</value>
+    </date>
+    <date name="InsertTable">
+      <value>Insert Table</value>
+    </date>
+    <date name="TableWizard">
+      <value>Table Wizard</value>
+    </date>	 	   
+    <date name="SetCellProperties">
+      <value>Set CellProperties</value>
+    </date>
+    <date name="ImageManager">
+      <value>Image Manager</value>
+    </date>
+    <date name="FlashManager">
+      <value>Flash Manager</value>
+    </date>
+    <date name="MediaManager">
+      <value>Media Manager</value>
+    </date>
+    <date name="FileManager">
+      <value>File Manager</value>
+    </date>
+    <date name="MainToolbar">
+      <value>Main Toolbar</value>
+    </date>	
+    <date name="Help">
+      <value>Help</value>
+    </date>
+    <date name="InsertToolbar">
+      <value>Insert Toolbar</value>
+    </date>
+    <date name="Toolbar1">
+      <value>Toolbar1</value>
+    </date>
+    <date name="DropdownToolbar">
+      <value>Dropdown Toolbar</value>
+    </date>
+    <date name="ResizeCommand">
+      <value>Resize Object</value>
+    </date>
+    <date name="SetHtml">
+      <value>Set Html</value>
+    </date>
+    <date name="ExecuteClientCommandErrorMsg">
+      <value>Exception while executing client event {0} Error:{1}</value>
+    </date>
+    <date name="NoFindCommandErrorMsg">
+      <value>Could not find the command {0} Please update your command list</value>
+    </date>
+    <date name="DialogToolbar">
+      <value>Dialog Toolbar</value>
+    </date>
+	  <date name="Cut">
+		  <value>Cut</value>
+	  </date>
+	  <date name="Paste">
+		  <value>Paste</value>
+	  </date>
+    <date name="ToolNotSupportedByNetscape">
+      <value><![CDATA[This tool is not supported by Mozilla/Netscape browsers.{0}]]></value>
+    </date>
+    <date name="InsertFieldsetTitle">
+      <value>Title</value>
+    </date>
+    <date name="InsertFieldsetContent">
+      <value>Content</value>
+    </date>
+    <date name="InsertQuoteTitle">
+      <value>Quote：</value>
+    </date>
+    <date name="TemplateManager">
+      <value>Template Manager</value>
+    </date>
+    <date name="LinkManager">
+      <value>Hyperlink Manager</value>
+    </date>
+    <date name="Enter">
+      <value>Enter Pressed</value>
+    </date>
+    <date name="ShiftEnter">
+      <value>Enter Pressed</value>
+    </date>
+    <date name="Bold">
+      <value>Bold</value>
+    </date>
+    <date name="UseCtrl_C">
+      <value>Please Use Ctrl+C</value>
+    </date>
+    <date name="FindAndReplace">
+      <value>Find And Replace</value>
+    </date>
+    <date name="Zoom">
+      <value>Zoom</value>
+    </date>
+    <date name="UseCtrl_V">
+      <value>Please Use Ctrl+V</value>
+    </date>
+    <date name="UseCtrl_X">
+      <value>Please Use Ctrl+X</value>
+    </date>
+    <date name="ClearFormatting">
+      <value>Clear Formatting</value>
+    </date>		 	
+    <date name="FormatBlock">
+      <value>FormatBlock</value>
+    </date>	  
+	<date name="FormatBlock.options">
+      <value><![CDATA[
+		[["ClearFormatting","body"],["Normal","Normal"],["Heading 1","<h1>"],["<h2>Heading 2</h2>","<h2>"],["<h3>Heading 3</h3>","<h3>"],["<h4>Heading 4</h4>","<h4>"],["<h5>Heading 5</h5>","<h5>"],["<dir>Directory List</dir>","<dir>"],["<menu>Menu List</menu>","<menu>"],["<pre>Formatted</pre>","<pre>"],["<address>Address</address>","<address>"]]
+		]]></value>
+    </date>		
+    <date name="Normal">
+      <value>Normal</value>
+    </date>
+    <date name="FormatStripper">
+      <value>Format Stripper</value>
+    </date>
+    <date name="ClearAllHtmlTags">
+      <value>All HTML Tags</value>
+    </date>
+    <date name="ClearWordFormatting">
+      <value>Microsoft Word Formatting</value>
+    </date>
+    <date name="ClearCssFormatting">
+      <value>Cascading Style Sheets</value>
+    </date>
+    <date name="ClearFontTags">
+      <value>Font Tags</value>
+    </date>
+    <date name="ClearSpanTags">
+      <value>Span Tags</value>
+    </date>
+    <date name="ImageMapManager">
+      <value>Image Map Manager</value>
+    </date>
+    <date name="ApplyClass">
+      <value>Apply CSS Class</value>
+    </date>
+    <date name="AskWordCleaning">
+      <value><![CDATA[The content you are trying to paste has MS Word formatting. Would you like to clean it?]]></value>
+    </date>
+    <date name="AddCustomColor">
+      <value>Add Custom Color...</value>
+    </date>
+    <date name="PromptColor">
+      <value>Please, provide the custom color HEX value:</value>
+    </date>
+    <date name="AddCustomHexColor">
+      <value>Add Hex Color...</value>
+    </date>	  
+    <date name="CodeHighlighter">
+      <value>Code Highlighter</value>
+    </date>	
+	<date name="PropertyControl.className.Text">
+      <value>Class</value>
+    </date>	
+    <date name="PropertyControl.borderColor.Text">
+      <value>Border Color</value>
+    </date>	
+    <date name="PropertyControl.bgColor.Text">
+      <value>BgColor</value>
+    </date>	 
+    <date name="PropertyControl.align.Text">
+      <value>Alignment</value>
+    </date>	 
+    <date name="PropertyControl.href.Text">
+      <value>URL</value>
+    </date>	  
+    <date name="PropertyControl.title.Text">
+      <value>ToolTip</value>
+    </date>	  
+    <date name="PropertyControl.target.Text">
+      <value>Target</value>
+    </date>	
+    <date name="PropertyControl.alt.Text">
+      <value>ToolTip</value>
+    </date>
+	<date name="PropertyControl.target.options">
+      <value><![CDATA[
+		[["_blank", "New Window"],["_self", "Same Window"],["_parent", "Parent Window"],["_top", "Browser Window"],["_search", "Search Pane"],["_media", "Media Pane"]]
+		]]></value>
+    </date>	  
+    <date name="PropertyControl.action.Text">
+      <value>Action</value>
+    </date>	  
+    <date name="PropertyControl.NAME.Text">
+      <value>Name</value>
+    </date>	  
+    <date name="PropertyControl.name.Text">
+      <value>Name</value>
+    </date>	 
+    <date name="PropertyControl.width.Text">
+      <value>Width</value>
+    </date> 
+    <date name="PropertyControl.height.Text">
+      <value>Height</value>
+    </date>	 
+    <date name="PropertyControl.vAlign.Text">
+      <value>Vertical Alignment</value>
+    </date>	 
+    <date name="PropertyControl.cellSpacing.Text">
+      <value>CellSpacing</value>
+    </date>
+    <date name="PropertyControl.cellPadding.Text">
+      <value>CellPadding</value>
+    </date>	
+    <date name="PropertyControl.border.Text">
+      <value>Border Width</value>
+    </date>
+    <date name="PropertyControl.noWrap.Text">
+      <value>NoWrap</value>
+    </date>	
+    <date name="PropertyControl.value.Text">
+      <value>Value</value>
+    </date>	
+    <date name="PropertyControl.id.Text">
+      <value>Id</value>
+    </date>	   
+    <date name="PropertyControl.accesskey.Text">
+      <value>Accesskey</value>
+    </date>
+    <date name="PropertyControl.abbr.Text">
+      <value>Abbr</value>
+    </date>	
+    <date name="PropertyControl.atomicselection.Text">
+      <value>Atomicselection</value>
+    </date>	 
+    <date name="PropertyControl.cols.Text">
+      <value>Cols</value>
+    </date>	 
+    <date name="PropertyControl.colspan.Text">
+      <value>Colspan</value>
+    </date>	 
+    <date name="PropertyControl.contenteditable.Text">
+      <value>Contenteditable</value>
+    </date>	
+    <date name="PropertyControl.disabled.Text">
+      <value>Disabled</value>
+    </date>	 
+    <date name="PropertyControl.dir.Text">
+      <value>Dir</value>
+    </date>	
+    <date name="PropertyControl.frame.Text">
+      <value>Frame</value>
+    </date>	
+    <date name="PropertyControl.hspace.Text">
+      <value>Hspace</value>
+    </date>	
+    <date name="PropertyControl.loop.Text">
+      <value>Loop</value>
+    </date>	
+    <date name="PropertyControl.unselectable.Text">
+      <value>Unselectable</value>
+    </date>	
+    <date name="PropertyControl.noshade.Text">
+      <value>Noshade</value>
+    </date>	
+    <date name="PropertyControl.rows.Text">
+      <value>Rows</value>
+    </date>	 
+    <date name="PropertyControl.readonly.Text">
+      <value>Readonly</value>
+    </date>	   
+    <date name="PropertyControl.rowspan.Text">
+      <value>Rowspan</value>
+    </date>	   
+    <date name="PropertyControl.rulesn.Text">
+      <value>Rules</value>
+    </date>	  
+    <date name="PropertyControl.summary.Text">
+      <value>Summary</value>
+    </date>	 	  
+    <date name="PropertyControl.start.Text">
+      <value>Start</value>
+    </date>		  
+    <date name="PropertyControl.src.Text">
+      <value>Src</value>
+    </date>	 	  
+    <date name="PropertyControl.size.Text">
+      <value>Size</value>
+    </date>	 	  
+    <date name="PropertyControl.vspace.Text">
+      <value>Vspace</value>
+    </date>
+    <date name="FontName">
+      <value>Font Name</value>
+    </date>
+    <date name="FontSize">
+      <value>Size</value>
+    </date>
+    <date name="ForeColor">
+      <value>Foreground Color</value>
+    </date>
+    <date name="BackColor">
+      <value>Background Color</value>
+    </date>
+    <date name="InsertRowAbove">
+      <value>Insert Row Above</value>
+    </date>	   
+    <date name="InsertRowBelow">
+      <value>Insert Row Below</value>
+    </date>	 	 
+    <date name="DeleteRow">
+      <value>Delete Row</value>
+    </date> 
+    <date name="InsertColumnLeft">
+      <value>Insert Column to the Left</value>
+    </date>
+    <date name="InsertColumnRight">
+      <value>Insert Column to the Right</value>
+    </date>
+    <date name="DeleteColumn">
+      <value>Delete Column</value>
+    </date>
+    <date name="MergeColumns">
+      <value>Merge Cells Horizontally</value>
+    </date>
+    <date name="MergeRows">
+      <value>Merge Cells Vertically</value>
+    </date>
+    <date name="SplitCell">
+      <value>Split Cell</value>
+    </date>
+    <date name="DeleteCell">
+      <value>DeleteCell</value>
+    </date>
+    <date name="DeleteTable">
+      <value>Delete Table</value>
+    </date>	   
+    <date name="SetTableProperties">
+      <value>Table Properties</value>
+    </date>
+	  <date name="SetHRProperties">
+		  <value>HR Properties</value>
+	  </date>
+	  <date name="ShowBorders">
+      <value>Show Borders</value>
+    </date>
+    <date name="InsertFormElement">
+      <value>Insert Form Element</value>
+    </date>
+    <date name="InsertSymbol">
+      <value>Insert Symbol</value>
+    </date>
+    <date name="FormForm">
+      <value>Form</value>
+    </date>
+    <date name="FormButton">
+      <value>Button</value>
+    </date>
+    <date name="FormCheckbox">
+      <value>Checkbox</value>
+    </date>
+    <date name="FormHidden">
+      <value>Hidden</value>
+    </date>
+    <date name="FormSelect">
+      <value>Select</value>
+    </date>
+    <date name="FormRadio">
+      <value>Radio</value>
+    </date>
+    <date name="FormPassword">
+      <value>Password</value>
+    </date>
+    <date name="FormReset">
+      <value>Reset</value>
+    </date>
+    <date name="FormSubmit">
+      <value>Submit</value>
+    </date>
+    <date name="FormText">
+      <value>Textbox</value>
+    </date>
+    <date name="FormTextarea">
+      <value>Textarea</value>
+    </date>	
+    <date name="FormDIV">
+      <value>Insert Layer</value>
+    </date>
+    <date name="InsertHorizontalRule">
+      <value>Horizontal Ruler</value>
+    </date>
+    <date name="InsertEmot">
+      <value>Insert Emot</value>
+    </date>		 	
+    <date name="WebHtmlEditorViewDom">
+      <value>View DOM</value>
+    </date>	  	 	
+    <date name="StatisticsWords">
+      <value>Words：</value>
+    </date>
+    <date name="StatisticsCharacters">
+      <value>Characters：</value>
+    </date>
+    <date name="RemoveElementTag">
+      <value>Remove Element Tag</value>
+    </date>		 
+    <date name="WebHtmlEditorViewRuntimeHtml">
+      <value>Runtime Html View</value>
+    </date>		  	 
+    <date name="InvalidNumber.Value">
+      <value>Invalid value. Please enter a number.</value>
+    </date>
+    <date name="AboutDialog">
+      <value>About WebHtmlEditor</value>
+    </date>		  	
+    <date name="FontNameArray.options">
+      <value><![CDATA[
+		["Agency FB", "Arial", "Arial Black", "Arial Narrow", "Arial Rounded MT Bold", "Batang", "BatangChe", "Blackadder ITC", "Bodoni MT", "Bodoni MT Black", "Bodoni MT Condensed", "Book Antiqua", "Bookman Old Style", "Bradley Hand ITC", "Brush Script MT", "Century Gothic", "Comic Sans MS", "Courier", "Courier New", "MS Sans Serif", "Script", "System", "Times New Roman", "Verdana", "Wide Latin", "Wingdings"]
+		]]></value>
+    </date>	 
+    <date name="Emot_PageLeftAreaText">
+      <value><![CDATA[Page：{0}/{1}&nbsp;&nbsp;{2}/PageSize&nbsp;&nbsp;Count:&nbsp;{3}&nbsp;个&nbsp;&nbsp;&nbsp;]]></value>
+    </date>
+    <date name="Emot_PrevPageText">
+      <value>Prev</value>
+    </date>
+    <date name="Emot_NextPageText">
+      <value>Next</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="LinkManager">
+    <date name="Tab1HeaderText">
+      <value>Hyperlink</value>
+    </date>
+
+	  <date name="Tab2HeaderText">
+		  <value>Anchor</value>
+	  </date>
+	  <date name="Tab3HeaderText">
+		  <value>Email</value>
+	  </date>
+    <date name="LinkUrl">
+      <value>URL:</value>
+    </date>
+    <date name="LinkText">
+      <value>Link Text:</value>
+    </date>
+    <date name="LinkType">
+      <value>Type:</value>
+    </date>
+    <date name="Other">
+      <value>other</value>
+    </date>
+    <date name="LinkTarget">
+      <value>Target:</value>
+    </date>
+    <date name="Target">
+      <value>Target</value>
+    </date>
+    <date name="LinkTooltip">
+      <value>Tooltip:</value>
+    </date>    
+    <date name="OK">
+      <value>OK</value>
+    </date>
+    <date name="Cancel">
+      <value>Cancel</value>
+    </date>
+	  <date name="AnchorText">
+		  <value>Name:</value>
+	  </date>
+	  <date name="EmailAddressText">
+		  <value>Email:</value>
+	  </date>
+	  <date name="EmailText">
+		  <value>Text:</value>
+	  </date>
+	  <date name="EmailSubject">
+		  <value>Subject:</value>
+	  </date>
+	  <date name="LinkAnchor">
+		  <value>Link Name:</value>
+	  </date>
+	  <date name="Target.options">
+		  <value><![CDATA[[["", "Target"],["_blank", "New Window"],["_self", "Same Window"],["_parent", "Parent Window"],["_top", "Browser Window"],["_search", "Search Pane"],["_media", "Media Pane"]]]]></value>
+	  </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="InsertTable">
+	  <date name="Tab1HeaderText">
+		  <value>Table Design</value>
+	  </date>
+	  <date name="Tab2HeaderText">
+		  <value>Table Properties</value>
+	  </date>
+	  <date name="Tab3HeaderText">
+		  <value>Cell Properties</value>
+	  </date>
+	  <date name="Columns">
+		  <value>Columns</value>
+	  </date>
+	  <date name="ColumnSpan">
+		  <value>Column Span</value>
+    </date>
+    <date name="Rows">
+      <value>Rows</value>
+    </date>
+    <date name="RowSpan">
+      <value>Row Span</value>
+    </date>
+    <date name="OK">
+      <value>OK</value>
+    </date>
+    <date name="Cancel">
+      <value>Cancel</value>
+    </date>
+    <date name="Dimensions">
+      <value>Dimensions</value>
+    </date>	   	
+    <date name="Additional">
+      <value>Additional</value>
+    </date>	
+    <date name="ImageManager">
+      <value>Image Manager</value>
+    </date>
+    <date name="Height">
+      <value>Height:</value>
+    </date>
+    <date name="Width">
+      <value>Width:</value>
+    </date>
+    <date name="Layout">
+      <value>Layout</value>
+    </date>
+    <date name="Alignment">
+      <value>Alignment:</value>
+    </date>
+    <date name="Background">
+      <value>Background</value>
+    </date>
+    <date name="CellSpacing">
+      <value>Cell Spacing:</value>
+    </date>
+    <date name="CellPadding">
+      <value>Cell Padding:</value>
+    </date>
+    <date name="Border">
+      <value>Border</value>
+    </date>
+    <date name="Size">
+      <value>Size:</value>
+    </date>
+    <date name="Frame">
+      <value>Frame:</value>
+    </date>
+    <date name="Id">
+      <value>Id:</value>
+    </date>
+    <date name="BackgroundImage">
+      <value>Background Image</value>
+    </date>
+    <date name="AddCustomColor">
+      <value>Add Custom Color...</value>
+    </date>
+    <date name="AddHexColor">
+      <value>Add Hex Color...</value>
+    </date>
+    <date name="PromptColor">
+      <value>Please, provide the custom color HEX value:</value>
+    </date>
+    <date name="BORDER_SIZE_OVERFLOW">
+      <value>The specified border size is greater than the maximum possible</value>
+    </date>
+    <date name="ContentAlignment">
+      <value>Content Alignment</value>
+    </date>   
+    <date name="NoWrapping">
+      <value>No Wrapping</value>
+    </date>
+	  <date name="BorderCollapse.Text">
+		  <value>Border Collapse:</value>
+	  </date>
+	  <date name="BorderCollapse.options">
+		  <value><![CDATA[[["", "None"],["separate", "separate"],["collapse", "collapse"],["inherit", "inherit"]]]]></value>
+	  </date>
+    <date name="InvalidCellWidth">
+      <value>Invalid cell width.</value>
+    </date>
+    <date name="InvalidCellHeight">
+      <value>Invalid cell height.</value>
+    </date>
+    <date name="InvalidTableWidth">
+      <value>Invalid table width.</value>
+    </date>
+    <date name="InvalidTableHeight">
+      <value>Invalid table height.</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="ImageManager">
+    <date name="Tab1HeaderText">
+      <value>Browse files</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>Upload Image</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>Ext</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>Name</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>Size</value>
+    </date>
+    <date name="ImageURL">
+      <value>Image URL:</value>
+    </date>
+    <date name="Insert">
+      <value>Insert</value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+    <date name="Upload">
+      <value>Upload：</value>
+    </date>
+    <date name="Directory">
+      <value>Directory：</value>
+    </date>
+    <date name="File">
+      <value>file：</value>
+    </date>
+    <date name="CreateImageWaterMark">
+      <value>Create image water mark</value>
+    </date>
+    <date name="CreateImageWaterMarkYes">
+      <value>Yes</value>
+    </date>
+    <date name="CreateImageWaterMarkNo">
+      <value>No</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>Create Folder</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>Cancel</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value>Deleting this folder will erase all the files in it if any. Are you sure?</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>Please select a file</value>
+    </date>
+	  <date name="ThumbnailImageNoFileMsg">
+		  <value>Please select a file</value>
+	  </date>
+	  <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[Create folder don`t contain：]]></value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>Upload file size：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>Gross：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>use：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>Spare：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>Upload Exe：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>Note：</strong> Upload single file max size is ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="Width">
+      <value>Width</value>
+    </date>
+    <date name="Height">
+      <value>Height</value>
+    </date>
+    <date name="Id">
+      <value>Id:</value>
+    </date>
+    <date name="CreateThumbnail">
+      <value>Create thumbnail</value>
+    </date>
+    <date name="NewImageName">
+      <value>New image name</value>
+    </date>
+    <date name="Create">
+      <value>Create</value>
+    </date>
+    <date name="MessageNoValidDimensions">
+      <value>Please, provide valid image dimensions</value>
+    </date>
+    <date name="LoadingImagePrompt">
+      <value>Loading image. Please wait...</value>
+    </date>
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>Is`not Find The Upload Form</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>Create not allowed</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value>Deleting this folder will erase all the files in it if any. Are you sure?</value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>Nothing chosen to delete</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value>Create folder don`t contain：</value>
+    </date>
+    <date name="ImagePropertiesHeaderTitle">
+      <value>Image Properties：</value>
+    </date>
+    <date name="ImagePropertiesTitle">
+      <value>Title：</value>
+    </date>
+    <date name="ImagePropertiesWidth">
+      <value>Width：</value>
+    </date>
+    <date name="ImagePropertiesHeight">
+      <value>Height：</value>
+    </date>
+    <date name="ImagePropertiesBorder">
+      <value>Border：</value>
+    </date>
+    <date name="ImagePropertiesAlign">
+      <value>Align：</value>
+    </date>
+    <date name="ImagePropertiesAlignDefalt">
+      <value>None</value>
+    </date>
+    <date name="ImagePropertiesAlignLeft">
+      <value>Left</value>
+    </date>
+    <date name="ImagePropertiesAlignRight">
+      <value>Right</value>
+    </date>
+    <date name="ImagePropertiesAlignTop">
+      <value>Top</value>
+    </date>
+    <date name="ImagePropertiesAlignMiddle">
+      <value>Middle</value>
+    </date>
+    <date name="ImagePropertiesAlignBottom">
+      <value>Bottom</value>
+    </date>
+    <date name="ImagePropertiesAlignAbsMiddle">
+      <value>AbsMiddle</value>
+    </date>
+    <date name="ImagePropertiesAlignAbsBottom">
+      <value>AbsBottom</value>
+    </date>
+    <date name="ImagePropertiesAlignBaseLine">
+      <value>BaseLine</value>
+    </date>
+    <date name="ImagePropertiesAlignTextTop">
+      <value>TextTop</value>
+    </date>
+    <date name="ImagePropertiesAlign">
+      <value>Align：</value>
+    </date>
+    <date name="ImagePropertiesVSpace">
+      <value>VSpace：</value>
+    </date>
+    <date name="ImagePropertiesHSpace">
+      <value>HSpace：</value>
+    </date>
+    <date name="ImagePropertiesBgColor">
+      <value>BgColor：</value>
+    </date>
+    <date name="ImagePropertiesFilter">
+      <value>Filter：</value>
+    </date>
+    <date name="ImagePropertiesFilterDefault">
+      <value>None</value>
+    </date>
+    <date name="ImagePropertiesFilterOpacity">
+      <value>Opacity</value>
+    </date>
+    <date name="ImagePropertiesFilterLineOpacity">
+      <value>Line Opacity</value>
+    </date>
+    <date name="ImagePropertiesFilterEmitOpacity">
+      <value>Emit Opacity</value>
+    </date>
+    <date name="ImagePropertiesFilterBlur">
+      <value>Blur</value>
+    </date>
+    <date name="ImagePropertiesFilterWindBlur">
+      <value>Wind Blur</value>
+    </date>
+    <date name="ImagePropertiesFilterRipple">
+      <value>Ripple</value>
+    </date>
+    <date name="ImagePropertiesFilterGray">
+      <value>Gray</value>
+    </date>
+    <date name="ImagePropertiesFilterWhite">
+      <value>White Opacity</value>
+    </date>
+    <date name="ImagePropertiesFilterDropShadow">
+      <value>DropShadow</value>
+    </date>
+    <date name="ImagePropertiesFilterShadow">
+      <value>Shadow</value>
+    </date>
+    <date name="ImagePropertiesFilterGlow">
+      <value>Glow</value>
+    </date>
+    <date name="ImagePropertiesFilterFlipv">
+      <value>Flipv</value>
+    </date>
+    <date name="ImagePropertiesFilterFliph">
+      <value>Fliph</value>
+    </date>
+    <date name="ImagePropertiesFilterGrays">
+      <value>Grays</value>
+    </date>
+    <date name="ImagePropertiesFilterXRay">
+      <value>XRay</value>
+    </date>
+    <date name="ImagePropertiesFilterInvert">
+      <value>Invert</value>
+    </date>
+    <date name="AlertNoValid">
+      <value>The filename is not right!</value>
+    </date>    
+    <date name="ProcessText">
+      <value>...File loading...Please wait...</value>
+    </date>
+	<date name="AddCustomColor">
+      <value>Add Custom Color...</value>
+    </date>
+    <date name="AddCustomHexColor">
+      <value>Add Hex Color...</value>
+    </date>
+    <date name="PromptColor">
+      <value>Please, provide the custom color HEX value:</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="InsertSymbol">
+    <date name="Tab1HeaderText">
+      <value><![CDATA[&nbsp;Especial&nbsp;]]></value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value><![CDATA[&nbsp;Symbol&nbsp;]]></value>
+    </date>
+    <date name="Tab3HeaderText">
+      <value><![CDATA[&nbsp;Math&nbsp;]]></value>
+    </date>
+    <date name="Tab4HeaderText">
+      <value><![CDATA[&nbsp;Unit&nbsp;]]></value>
+    </date>
+    <date name="Tab5HeaderText">
+      <value><![CDATA[&nbsp;Number&nbsp;]]></value>
+    </date>
+    <date name="Tab6HeaderText">
+      <value><![CDATA[&nbsp;PinYin&nbsp;]]></value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+    <date name="PreviewTitle">
+      <value>PreView</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="FlashManager">
+    <date name="Tab1HeaderText">
+      <value>Browse files</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>Upload Flash</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>Ext</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>Name</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>Size</value>
+    </date>
+    <date name="FlashURL">
+      <value>Flash URL:</value>
+    </date>
+    <date name="Insert">
+      <value>Insert</value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+    <date name="Upload">
+      <value>Upload：</value>
+    </date>
+    <date name="Directory">
+      <value>Directory：</value>
+    </date>
+    <date name="File">
+      <value>file：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>Create Folder</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>Cancel</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value><![CDATA[Deleting this folder will erase all the files in it if any.\nAre you sure?]]></value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>Please select a file</value>
+    </date>
+	<date name="CreateDirectoryBedMsg">
+      <value><![CDATA[Create folder don`t contain：]]></value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>Upload file size：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>Gross：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>use：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>Spare：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>Upload Exe：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>Note：</strong> Upload single file max size is ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>PreView Mode</value>
+    </date>
+    <date name="Yes">
+      <value>Yes</value>
+    </date>
+    <date name="No">
+      <value>No</value>
+    </date>
+    <date name="Width">
+      <value>Width</value>
+    </date>
+    <date name="Height">
+      <value>Height</value>
+    </date>
+    <date name="Id">
+      <value>Id:</value>
+    </date>
+    <date name="Create">
+      <value>Create</value>
+    </date>
+    <date name="MessageNoValidDimensions">
+      <value>Please, provide valid flash dimensions</value>
+    </date>
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>Is`not Find The Upload Form</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>Create not allowed</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value><![CDATA[Deleting this folder will erase all the files in it if any.\nAre you sure?]]></value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>Nothing chosen to delete</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[Create folder don`t contain：]]></value>
+    </date>
+    <date name="ClassID">
+      <value>Class ID:</value>
+    </date>
+    <date name="FlashVersion">
+      <value>Flash Version:</value>
+    </date>
+    <date name="High">
+      <value>High</value>
+    </date>
+    <date name="Medium">
+      <value>Medium</value>
+    </date>
+    <date name="Low">
+      <value>Low</value>
+    </date>
+    <date name="Baseline">
+      <value>Baseline</value>
+    </date>
+    <date name="Bottom">
+      <value>Bottom</value>
+    </date>
+    <date name="Left">
+      <value>Left</value>
+    </date>
+    <date name="Middle">
+      <value>Middle</value>
+    </date>
+    <date name="Right">
+      <value>Right</value>
+    </date>
+    <date name="TextTop">
+      <value>TextTop</value>
+    </date>
+    <date name="Top">
+      <value>Top</value>
+    </date>
+    <date name="LeftTop">
+      <value>Left Top</value>
+    </date>
+    <date name="LeftCenter">
+      <value>Left Center</value>
+    </date>
+    <date name="LeftBottom">
+      <value>Left Bottom</value>
+    </date>
+    <date name="RightTop">
+      <value>Right Top</value>
+    </date>
+    <date name="RightCenter">
+      <value>Right Center</value>
+    </date>
+    <date name="RightBottom">
+      <value>Right Bottom</value>
+    </date>
+    <date name="CenterTop">
+      <value>Center Top</value>
+    </date>
+    <date name="CenterCenter">
+      <value>Center Center</value>
+    </date>
+    <date name="CenterBottom">
+      <value>Center Bottom</value>
+    </date>
+    <date name="NoColor">
+      <value>No Color</value>
+    </date>
+    <date name="Black">
+      <value>Black</value>
+    </date>
+    <date name="Blue">
+      <value>Blue</value>
+    </date>
+    <date name="Green">
+      <value>Green</value>
+    </date>
+    <date name="Orange">
+      <value>Orange</value>
+    </date>
+    <date name="Red">
+      <value>Red</value>
+    </date>
+    <date name="White">
+      <value>White</value>
+    </date>
+    <date name="Yellow">
+      <value>Yellow</value>
+    </date>
+    <date name="NoteClassID">
+      <value><![CDATA[<strong>Note: </strong> If you know the exact Class ID of the flash file, provide it in the respective field. Include the prefix (e.g. \"clsid\":).]]></value>
+    </date>
+    <date name="AlertNoValid">
+      <value>The filename is not right!</value>
+    </date>
+    <date name="AlertWidthHeight">
+      <value>Please, provide width and height of the flash file!</value>
+    </date>
+    <date name="AlertClassID">
+      <value>Please, provide a Class ID!</value>
+    </date>
+    <date name="ProcessText">
+      <value>...File loading...Please wait...</value>
+    </date>
+
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="MediaManager">
+    <date name="Tab1HeaderText">
+      <value>Browse files</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>Upload Media</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>Ext</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>Name</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>Size</value>
+    </date>
+    <date name="FileURL">
+      <value>Media URL:</value>
+    </date>
+    <date name="Insert">
+      <value>Insert</value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+    <date name="Upload">
+      <value>Upload：</value>
+    </date>
+    <date name="Directory">
+      <value>Directory：</value>
+    </date>
+    <date name="File">
+      <value>file：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>Create Folder</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>Cancel</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value><![CDATA[Deleting this folder will erase all the files in it if any.\nAre you sure?]]></value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>Please select a file</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[Create folder don`t contain：]]></value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>Upload file size：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>Gross：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>use：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>Spare：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>Upload Exe：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>Note：</strong> Upload single file max size is ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>PreView Mode</value>
+    </date>
+    <date name="Width">
+      <value>Width</value>
+    </date>
+    <date name="Height">
+      <value>Height</value>
+    </date>
+    <date name="MessageNoValidDimensions">
+      <value>Please, provide valid flash dimensions</value>
+    </date>
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>Is`not Find The Upload Form</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>Create not allowed</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value><![CDATA[Deleting this folder will erase all the files in it if any.\nAre you sure?]]></value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>Nothing chosen to delete</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[Create folder don`t contain：]]></value>
+    </date>
+    <date name="Align">
+      <value>Align</value>
+    </date>
+    <date name="Baseline">
+      <value>Baseline</value>
+    </date>
+    <date name="Bottom">
+      <value>Bottom</value>
+    </date>
+    <date name="Left">
+      <value>Left</value>
+    </date>
+    <date name="Middle">
+      <value>Middle</value>
+    </date>
+    <date name="Right">
+      <value>Right</value>
+    </date>
+    <date name="TextTop">
+      <value>TextTop</value>
+    </date>
+    <date name="Top">
+      <value>Top</value>
+    </date>
+    <date name="AlertNoValid">
+      <value>The filename is not right!</value>
+    </date>
+    <date name="ProcessText">
+      <value>...File loading...Please wait...</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+	  <date name="Loop.Text">
+		  <value>Loop</value>
+	  </date>
+	  <date name="Loop.options.true">
+		  <value>Yes</value>
+	  </date>
+	  <date name="Loop.options.false">
+		  <value>No</value>
+	  </date>
+	  <date name="AutoStart.Text">
+		  <value>AutoStart</value>
+	  </date>
+	  <date name="AutoStart.options.true">
+		  <value>Yes</value>
+	  </date>
+	  <date name="AutoStart.options.false">
+		  <value>No</value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="FileManager">
+    <date name="Tab1HeaderText">
+      <value>Browse Files</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>Upload File</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>Ext</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>Name</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>Size</value>
+    </date>
+    <date name="FlashURL">
+      <value>Flash URL:</value>
+    </date>
+    <date name="Insert">
+      <value>Insert</value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+    <date name="Upload">
+      <value>Upload：</value>
+    </date>
+    <date name="Directory">
+      <value>Directory：</value>
+    </date>
+    <date name="File">
+      <value>file：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>Create Folder</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>Cancel</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>Please select a file</value>
+    </date>
+	<date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>Is`not Find The Upload Form</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>Create not allowed</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value><![CDATA[Deleting this folder will erase all the files in it if any. Are you sure?]]></value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>Nothing chosen to delete</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[Create folder don`t contain：]]></value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>Upload file size：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>Gross：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>use：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>Spare：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>Upload Exe：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>Note：</strong> Upload single file max size is ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>PreView Mode</value>
+    </date>
+    <date name="Width">
+      <value>Width</value>
+    </date>
+    <date name="Height">
+      <value>Height</value>
+    </date>
+    <date name="MessageNoValidDimensions">
+      <value>Please, provide valid flash dimensions</value>
+    </date>
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>Is`not Find The Upload Form</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>Create not allowed</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value>Are you sure you want to delete this file?</value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value><![CDATA[Deleting this folder will erase all the files in it if any. Are you sure?]]></value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>Nothing chosen to delete</value>
+    </date>
+    <date name="AlertNoValid">
+      <value>The filename is not right!</value>
+    </date>
+    <date name="Tooltip">
+      <value>Tooltip</value>
+    </date>
+    <date name="Target">
+      <value>Target</value>
+    </date>
+    <date name="NewOtherFileName">
+      <value>NewFileName</value>
+    </date>
+    <date name="ProcessText">
+      <value>...File loading...Please wait...</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="TemplateManager">
+    <date name="Tab1HeaderText">
+      <value>Browse Template</value>
+    </date>
+    <date name="Tab2HeaderText">
+      <value>Upload File</value>
+    </date>
+    <date name="FileBrowserExt">
+      <value>Ext</value>
+    </date>
+    <date name="FileBrowserName">
+      <value>Name</value>
+    </date>
+    <date name="FileBrowserSize">
+      <value>Size</value>
+    </date>
+    <date name="TemplateURL">
+      <value>Template URL:</value>
+    </date>    
+    <date name="Insert">
+      <value>Insert</value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+    <date name="Upload">
+      <value>Upload：</value>
+    </date>
+    <date name="Directory">
+      <value>Directory：</value>
+    </date>
+    <date name="File">
+      <value>file：</value>
+    </date>
+    <date name="NewFolderPanelOK">
+      <value>Create Folder</value>
+    </date>
+    <date name="NewFolderPanelCancel">
+      <value>Cancel</value>
+    </date>
+    <date name="InsertNoFileMsg">
+      <value>Please select a file</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeTitle">
+      <value>Upload file size：</value>
+    </date>
+    <date name="UpLoadAllowUpLoadSizeText">
+      <value>Gross：</value>
+    </date>
+    <date name="UseUpLoadAllowUpLoadSizeText">
+      <value>use：</value>
+    </date>
+    <date name="SpareUpLoadAllowUpLoadSizeText">
+      <value>Spare：</value>
+    </date>
+    <date name="UpLoadFileExt">
+      <value>Upload Exe：</value>
+    </date>
+    <date name="NoteMaxSize">
+      <value><![CDATA[<strong>Note：</strong> Upload single file max size is ]]></value>
+    </date>
+    <date name="FOLDER_ITEMS">
+      <value> items inside</value>
+    </date>
+    <date name="CheckPreViewText">
+      <value>PreView Mode</value>
+    </date>
+    <date name="Width">
+      <value>Width</value>
+    </date>
+    <date name="Height">
+      <value>Height</value>
+    </date>
+    <date name="MessageNoValidDimensions">
+      <value>Please, provide valid flash dimensions</value>
+    </date>
+    <date name="UPLOAD_FORM_NOT_FIND_ALERT">
+      <value>Is`not Find The Upload Form</value>
+    </date>
+    <date name="CREATE_NOT_ALLOWED_ALERT">
+      <value>Create not allowed</value>
+    </date>
+    <date name="DELETE_FILE_ALERT">
+      <value><![CDATA[Are you sure you want to delete this file?]]></value>
+    </date>
+    <date name="DELETE_FOLDER_ALERT">
+      <value><![CDATA[Deleting this folder will erase all the files in it if any.\nAre you sure?]]></value>
+    </date>
+    <date name="DELETE_NONE_ALERT">
+      <value>Nothing chosen to delete</value>
+    </date>
+    <date name="AlertNoValid">
+      <value>The filename is not right!</value>
+    </date>
+    <date name="CreateDirectoryBedMsg">
+      <value><![CDATA[Create folder don`t contain：]]></value>
+    </date>
+    <date name="Tooltip">
+      <value>Tooltip</value>
+    </date>
+    <date name="Target">
+      <value>Target</value>
+    </date>
+    <date name="NewOtherFileName">
+      <value>NewFileName</value>
+    </date>
+    <date name="ProcessText">
+      <value>...File loading...Please wait...</value>
+    </date>
+	  <date name="FileTreeFilterText">
+		  <value><![CDATA[&nbsp;&nbsp;FileTreeFilter:]]></value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="ImageMapManager">
+    <date name="Tab1HeaderText">
+      <value>ImageMap Manager</value>
+    </date>
+    <date name="CreateNewMap">
+      <value>New Map</value>
+    </date>
+    <date name="OK">
+      <value>OK</value>
+    </date>
+    <date name="Cancel">
+      <value>Cancel</value>
+    </date>
+	  <date name="ImageFieldSet">
+		  <value>Image Properties</value>
+	  </date>
+	  <date name="ImageSrc">
+		  <value>Image Src</value>
+	  </date>
+	  <date name="NewArea">
+		  <value>Create Area</value>
+	  </date>
+	  <date name="RectangleShapeName">
+		  <value>Rectangle</value>
+	  </date>
+	  <date name="CircleShapeName">
+		  <value>Circle</value>
+	  </date>
+	  <date name="PolygonShapeName">
+		  <value>Polygon</value>
+	  </date>
+	  <date name="HowToAdd">
+		  <value>You can drag over the image to create a new Area.</value>
+	  </date>
+	  <date name="AreaFieldSet">
+		  <value>Selected Area Properties</value>
+	  </date>
+	  <date name="Left">
+		  <value>Left</value>
+	  </date>
+	  <date name="Top">
+		  <value>Top</value>
+	  </date>
+	  <date name="Width">
+		  <value>Width</value>
+	  </date>
+	  <date name="Height">
+		  <value>Height</value>
+	  </date>
+	  <date name="Url">
+		  <value>Url</value>
+	  </date>
+	  <date name="Target">
+		  <value>Target</value>
+	  </date>
+	  <date name="Target.options">
+		  <value><![CDATA[[["", "Target"],["_blank", "New Window"],["_self", "Same Window"],["_parent", "Parent Window"],["_top", "Browser Window"],["_search", "Search Pane"],["_media", "Media Pane"]]]]></value>
+	  </date>
+	  <date name="Comment">
+		  <value>Comment</value>
+	  </date>
+	  <date name="Update">
+		  <value>Update</value>
+	  </date>
+	  <date name="Remove">
+		  <value>Remove</value>
+	  </date>
+	  <date name="RemoveAll">
+		  <value>RemoveAll</value>
+	  </date>
+	  <date name="AlertInvalidProperties">
+		  <value>Invalid Properties!</value>
+	  </date>
+	  <date name="AlertDeleteAllAreas">
+		  <value>Are you sure you want to delete ALL areas.</value>
+	  </date>
+	  <date name="AlertDeleteArea">
+		  <value>Are you sure you want to delete this area.</value>
+	  </date>
+	  <date name="SelectImageAlt">
+		  <value>Please choose an image in order to create image map.</value>
+	  </date>
+	  <date name="ShapeAlt">
+		  <value>Drag the bottom right corner to resize the Area.</value>
+	  </date>
+  </ResourcesName>
+  <ResourcesName name="SetCellProperties">
+    <date name="Tab1HeaderText">
+      <value>CellProperties</value>
+    </date>
+    <date name="Columns">
+      <value>Columns</value>
+    </date>
+    <date name="ColumnSpan">
+      <value>Column Span</value>
+    </date>
+    <date name="Rows">
+      <value>Rows</value>
+    </date>
+    <date name="RowSpan">
+      <value>Row Span</value>
+    </date>
+    <date name="OK">
+      <value>OK</value>
+    </date>
+    <date name="Cancel">
+      <value>Cancel</value>
+    </date>
+    <date name="Dimensions">
+      <value>Dimensions</value>
+    </date>
+    <date name="Height">
+      <value>Height:</value>
+    </date>
+    <date name="Width">
+      <value>Width:</value>
+    </date>
+    <date name="Layout">
+      <value>Layout</value>
+    </date>
+    <date name="Alignment">
+      <value>Alignment:</value>
+    </date>
+    <date name="Background">
+      <value>Background</value>
+    </date>
+    <date name="CellSpacing">
+      <value>Cell Spacing:</value>
+    </date>
+    <date name="CellPadding">
+      <value>Cell Padding:</value>
+    </date>
+    <date name="Border">
+      <value>Border</value>
+    </date>
+    <date name="Size">
+      <value>Size:</value>
+    </date>
+    <date name="Frame">
+      <value>Frame:</value>
+    </date>
+    <date name="Id">
+      <value>Id:</value>
+    </date>
+    <date name="BackgroundImage">
+      <value>Background Image</value>
+    </date>
+    <date name="AddCustomColor">
+      <value>Add Custom Color...</value>
+    </date>
+    <date name="AddHexColor">
+      <value>Add Hex Color...</value>
+    </date>
+    <date name="PromptColor">
+      <value>Please, provide the custom color HEX value:</value>
+    </date>
+    <date name="BORDER_SIZE_OVERFLOW">
+      <value>The specified border size is greater than the maximum possible</value>
+    </date>
+    <date name="ContentAlignment">
+      <value>Content Alignment</value>
+    </date>
+    <date name="Horizontal">
+      <value>Horizontal:</value>
+    </date>
+    <date name="Additional">
+      <value>Additional</value>
+    </date>
+    <date name="NoWrapping">
+      <value>No Wrapping</value>
+    </date>
+    <date name="InvalidCellWidth">
+      <value>Invalid cell width.</value>
+    </date>
+    <date name="InvalidCellHeight">
+      <value>Invalid cell height.</value>
+    </date>
+    <date name="InvalidTableWidth">
+      <value>Invalid table width.</value>
+    </date>
+    <date name="InvalidTableHeight">
+      <value>Invalid table height.</value>
+    </date>
+  </ResourcesName>
+
+	<ResourcesName name="SetHRProperties">
+		<date name="Tab1HeaderText">
+			<value>Set HR Properties</value>
+		</date>
+		<date name="Id.Text">
+			<value>Id:</value>
+		</date>
+		<date name="Width.Text">
+			<value>Width:</value>
+		</date>
+		<date name="Height.Text">
+			<value>Size:</value>
+		</date>
+		<date name="Color.Text">
+			<value>Color:</value>
+		</date>
+		<date name="Align.Text">
+			<value>Height:</value>
+		</date>
+		<date name="AddCustomColor">
+			<value>Add Custom Color...</value>
+		</date>
+		<date name="AddHexColor">
+			<value>Add Hex Color...</value>
+		</date>
+		<date name="PromptColor">
+			<value>Please, provide the custom color HEX value:</value>
+		</date>
+		<date name="Ok.Text">
+			<value>OK:</value>
+		</date>
+		<date name="InvalidWidth">
+			<value>Invalid hr Width.</value>
+		</date>
+		<date name="InvalidHeight">
+			<value>Invalid hr Size.</value>
+		</date>
+		<date name="Close.Text">
+			<value>关闭</value>
+		</date>
+	</ResourcesName>
+  <ResourcesName name="AboutDialog">
+    <date name="Tab1HeaderText">
+      <value>About WebHtmlEditor</value>
+    </date>
+    <date name="FreeVersion">
+      <value>Free Version</value>
+    </date>
+    <date name="VersionVisit">
+      <value>WebSite：</value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+  </ResourcesName>	
+  <ResourcesName name="CodeHighlighter">
+    <date name="Tab1HeaderText">
+      <value>CodeHighlighter</value>
+    </date>
+    <date name="Button.Ok.Text">
+      <value>OK</value>
+    </date>	  
+    <date name="Button.Cancel.Text">
+      <value>Close</value>
+    </date>	   
+    <date name="Language.Text">
+      <value>Language：</value>
+    </date>	
+  </ResourcesName>
+  <ResourcesName name="FindAndReplace">
+    <date name="Tab1HeaderText">
+      <value>Find And Replace</value>
+    </date>
+    <date name="SearchIn">
+      <value>Search:</value>
+    </date>
+    <date name="SearchEntireText">
+      <value>Entire text</value>
+    </date>
+    <date name="SearchSelection">
+      <value>Selection only</value>
+    </date>
+    <date name="SearchDirection">
+      <value>Direction:</value>
+    </date>
+    <date name="MatchCase">
+      <value>Match case</value>
+    </date>
+    <date name="WholeWordsOnly">
+      <value>Match whole words only</value>
+    </date>
+    <date name="SearchUp">
+      <value>Up</value>
+    </date>
+    <date name="SearchDown">
+      <value>Down</value>
+    </date>
+    <date name="OK">
+      <value>OK</value>
+    </date>
+    <date name="Cancel">
+      <value>Cancel</value>
+    </date>
+    <date name="SearchCriteriaNotSpecified">
+      <value>Search criteria not specified</value>
+    </date>
+    <date name="NoSearchTarge">
+      <value>No content to search</value>
+    </date>
+    <date name="FinishedSearching">
+      <value>WebHtmlEditor finished its search</value>
+    </date>
+    <date name="SearchText">
+      <value>Find:</value>
+    </date>
+    <date name="FindNext">
+      <value>Find Next</value>
+    </date>
+    <date name="Replace">
+      <value>Replace</value>
+    </date>
+    <date name="ReplacementText">
+      <value>Replace with:</value>
+    </date>
+    <date name="ReplaceAll">
+      <value>Replace All</value>
+    </date>
+    <date name="NoSearchTarget">
+      <value>No content to search</value>
+    </date>
+    <date name="AndHasMade">
+      <value>and made</value>
+    </date>
+    <date name="Replacements">
+      <value>replacements.</value>
+    </date>
+  </ResourcesName>
+  <ResourcesName name="Help">
+    <date name="Tab1HeaderText">
+      <value>Help</value>
+    </date>
+    <date name="Cancel">
+      <value>Cancel</value>
+    </date>
+    <date name="Close">
+      <value>Close</value>
+    </date>
+    <date name="HelpeContent">
+      <value>
+        <![CDATA[
+      <a name=top></a>
+<ul>
+<li><a href="#function">Function sum up</a> 
+<li><a href="#face">interface sum up</a> 
+<li><a href="#menu">menu fence operation instructions</a> 
+<li><a href="#edit">editor fence operation instructions</a> 
+<li><a href="#state">state fence operation instructions</a> 
+<li><a href="#skill">using skill</a> 
+<li><a href="#question">key to difficulty</a></li></ul>
+<hr SIZE=1>
+<a name=function></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-size:12pt">The function of the online editing machine is summed up:</span> 
+<p>The online editing machines of the finding namely income . As its name suggests, can use the editor ways of the finding namely income to edit the article with excellent pictures and texts in the network, news , discussing such many kinds of word processing application as sticking , notice , keeping a record of events ,etc.. If its main characteristic is left: </p>
+<ul>
+<li><b>The finding is an income</b><br>Namely result shown until resulted and editored of the page to output unanimous through characters , picture , editing machine of editor HTML mark, let users carry on revising , composing ,etc. to the editor's content conveniently。 
+<li><b>Automatically it change HTML code into</b><br>at editor characters, state of editor, such contents as the pictures ,etc. all can change the backstage supporter into HTML mark language that the browser discerned, the user can be revising the code mark in the state of the code. 
+<li><b>Simple and easy to use</b><br>The editor and operation method of the editing machine are similar to such famous homepage-making software as FrontPage , Dreamweaver ,etc.. Need any HTML grammar knowledge , operation of melon type let even have user , homepage-making of experience not to can grasp fast too。 
+<li><b>Convenient and swift</b><br>Use finding namely editing machine of income can swift , editor produce result first-class picture and text result conveniently, if use the pure method editor who writes the code by hand to need wasting a large amount of time and energy。</li></ul>
+<hr SIZE=1>
+<a name=face></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-size:12pt">The online editing machine interface is summed up：</span> 
+<p>The online editing machine interfaces of the finding namely income are divided into three following major parts mainly：</p>
+<ul>
+<li><b><a href="#menu">Menu column</a></b><br>The editing machine top is a menu column, put selecting and button icons of different editting function mainly, user need icon of clicking or choose relevant to it selects to be can real-time to is it is it or fix , decorate to add to go on to editor content , fence of editor only。 
+<li><b><a href="#edit">Editor fence</a></b><br>blank space for editor fence, mainly for users to input and editor's content use, contents editted at the same time are all finding namely income , but there are some contents , for instance movable picture , characters , film ,etc. will only be in musty condition under editor's state, need users to transform into the preview state and can be reproduced trully。 
+<li><b><a href="#state">State fence</a></b><br>there is in bottom editing machine state fence , putting the button icon which changes the state of the editing machine mainly, the state is divided into altogether: State of the code , editor's state (acquiescence ) , preview state. Concrete each function of state please is it help " fence operation instructions of the state " , centre of catalogue to see。</li></ul>
+<hr SIZE=1>
+<a name=menu></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-size:12pt">Menu column operation instructions of the online editing machine：</span> 
+<p>First, the menu column icon function operation instructions of editing machine is as follows：</p>
+<ul>
+<li><img src="print.gif" border=0>：Type the content that the page hits the editing machine。
+<li><img src="FindAndReplace.gif" border=0>：Find out or replace editor's content of the area。 
+<li><img src="bold.gif" border=0>：It is the runic to set up the script design。 
+<li><img src="italic.gif" border=0>：It is the italic to set up the script design。 
+<li><img src="underline.gif" border=0>：Set up the script design in order to bring up and put marking off。 
+<li><img src="strikethrough.gif" border=0>：Set up the script design in order to rule while taking。 
+<li><img src="superscript.gif" border=0>：Set up script design mark on being。 
+<li><img src="subscript.gif" border=0>：It is the suffix to set up the script design。
+<li><img src="justifyleft.gif" border=0>：Set up the aline left of content。 
+<li><img src="justifycenter.gif" border=0>：Set up the aline right of content。 
+<li><img src="justifyright.gif" border=0>：Set up the content to the aline of center。 
+<li><img src="justifyfull.gif" border=0>：Set up the content to the aline of hitting。 
+<li><img src="insertorderedlist.gif" border=0>：Set up the content and tabulate the form to arrange with the serial number。 
+<li><img src="insertunorderedlist.GIF" border=0>：Set up the content to arrange by tabulating a form。 
+<li><img src="Outdent.GIF" border=0>：Reduce the indentation amount of the content。 
+<li><img src="INDENT.GIF" border=0>：Increase the indentation amount of the content。 
+<li><img src="forecolor.gif" border=0>：Set up the color of the script。 
+<li><img src="BackCOLOR.GIF" border=0>：Set up the background color of the script。 
+<li><img src="cut.gif" border=0>：Shear the content of appointing。 
+<li><img src="copy.gif" border=0>：copy the content of appointing。 
+<li><img src="paste.gif" border=0>：Paste and cut the content in the flitch。 
+<li><img src="pastetext.gif" border=0>：Paste and cut the content in the flitch in the form of pure text。 
+<li><img src="PasteFromWord.gif" border=0>：Paste the content duplicated from Word, get rid of the redundant form。
+<li><img src="PasteFromWordNoFontsNoSizes.gif" border=0>：Paste content that duplicate in Word , go word peculiar form that form correlated with script 。
+<li><img src="PasteAsHtml.gif" border=0>：Form of pasting HTML code and keeping HTML code。   
+<li><img src="DELETE.GIF" border=0>：Delete the content of appointing。 
+<li><img src="removeformat.gif" border=0>：Move the except that self-defining or of appointing the content form。 
+<li><img src="undo.gif" border=0>：disappear previous operation。 
+<li><img src="redo.gif" border=0>：Resume previous operation。 
+<li><img src="selectall.gif" border=0>：Select all contents。 
+<li><img src="unselect.gif" border=0>：Cancel the selected content。 
+<li><img src="InsertFormElement.gif" border=0>：Form menu。 
+<li><img src="FormText.gif" border=0>：Insert the text input frame。 
+<li><img src="FormTextArea.gif" border=0>：Inserting the characters area。 
+<li><img src="FormRadio.gif" border=0>：Insert and select the Radio only。 
+<li><img src="FormCheckbox.gif" border=0>：Meddle in the CheckBox frame。 
+<li><img src="FormDropdown.gif" border=0>：Meddle in the Dropdown frame。 
+<li><img src="FormButton.gif" border=0>：Insert the button。 
+<li><img src="InsertHorizontalRule.gif" border=0>：Insert levels。 
+<li><img src="br.gif" border=0>：Insert the incantation of entering a new line。 
+<li><img src="InsertParagraph.gif" border=0>：Insert paragraphs。 
+<li><img src="LinkManager.gif" border=0>：Insert or revise super chaining。 
+<li><img src="unlink.gif" border=0>：Delete super chaining or the label。 
+<li><img src="ImageMapManager.gif" border=0>：Hot chaining of figure。 
+<li><img src="TableMenu.gif" border=0>：Table menu。 
+<li><img src="TableInsert.gif" border=0>：Insert Table...。 
+<li><img src="TableProp.gif" border=0>：Attribute of the Table...。 
+<li><img src="TableCellProp.gif" border=0>：Case attribute of the Cell...。 
+<li><img src="TableCellSplit.gif" border=0>：Split up the Cell dose...。 
+<li><img src="TableRowProp.gif" border=0>：Attribute that Row in Table...。 
+<li><img src="TableRowInsertAbove.gif" border=0>：Insert the Row (in the top)。 
+<li><img src="TableRowInsertBelow.gif" border=0>：Insert the Row (below)。 
+<li><img src="TableRowMerge.gif" border=0>：Merge Row (below)。 
+<li><img src="TableRowSplit.gif" border=0>：Split Row the Cell dose...。 
+<li><img src="TableColInsertLeft.gif" border=0>：Insert and Cell (in the left side)。 
+<li><img src="TableColInsertRight.gif" border=0>：Insert and Cell (in the right side)。 
+<li><img src="TableColMerge.gif" border=0>：It Cell to amalgamate ( To the right side)。 
+<li><img src="TableColSplit.gif" border=0>：It Cell to divide up。 
+<li><img src="fieldset.gif" border=0>：Insert the frame of the column in or revise in the appointed position。 
+<li><img src="ImageManager.gif" border=0>：Insert the picture in or revise in the appointed position。 
+<li><img src="flashManager.gif" border=0>：Insert in Flash cartoon in the appointed position。 
+<li><img src="mediaManager.gif" border=0>：Insert the media file broadcast automatically in the appointed position。 
+<li><img src="fileManager.gif" border=0>：Insert in other files in the appointed position。 
+<li><img src="remoteupload.gif" border=0>：The long-range automatic file is obtained。 
+<li><img src="InsertExecl.gif" border=0>：Insert in EXCEL form in the appointed position。 
+<li><img src="InsertSymbol.gif" border=0>：Insert in the special character in the appointed position。 
+<li><img src="InsertEmot.gif" border=0>：Insert in the expression picture in the appointed position。 
+<li><img src="bgpic.gif" border=0>：Appoint the background picture of the position to manage。  
+<li><img src="date.gif" border=0>：Insert in present date in the appointed position。 
+<li><img src="time.gif" border=0>：Insert in present time in the appointed position。 
+<li><img src="InsertQuote.gif" border=0>：Change and appoint content as the design of quoting。 
+<li><img src="showborders.gif" border=0>：Show or hide the guilding principle。  
+<li><img src="AbsolutePosition.gif" border=0>：Relatively or set up the function in the absolute position。 
+<li><img src="forward.gif" border=0>：Have and move one layer。 
+<li><img src="backward.gif" border=0>：Shift down one layer。 
+<li><img src="sizeplus.gif" border=0>：Increase in the editor district。 
+<li><img src="sizeminus.gif" border=0>：Reduce the editor district。 
+<li><img src="Code_Mode.gif" border=0>：Transfer to a state of a code。 
+<li><img src="Edit_Mode.gif" border=0>：Transfer to editor's state。 
+<li><img src="View_Mode.gif" border=0>：Transfer to a preview state。 
+<li><img src="help.gif" border=0>：Look over that uses help online。 
+<li><img src="aboutDialog.gif" border=0>：Copyright information about the editing machine。 </ul>
+<p>second, editing machine menu is it select the function operation instructions as follows to draw under the fence：</p>
+<ul>
+<li>Form of the paragraph:：<br>set up paragraph form , characters of content , make content proper arrangement and easy to read。 
+<li>Special script form：<br>sets up the special form of the content of the characters, including delete the line , flight characters , moving the characters ,etc..。 
+<li>Choose the script：<br>set up script form , characters of content , can is it fall out script form that produce in tabulating to set up with self-defining script function. Note: Need viewer operate system installation have corresponding script file can show self-defining script normally just。 
+<li>shop：<br>Set up the size of the content of the characters. Divide 7 kinds of size altogether. . 
+<li>self-defining design：<br>Use the self-defining design。</li> 
+<li>Zoom：<br>Narrow or enlarge the content in the editor district。</li></ul><br><br>
+<p>Third , precautions：</p>
+<ol>
+<li>Offer the button which revises the function or select partly, only need to choose the target that meddled in originally, and then press the same button or select , can revise。 
+<li>Offer the button which is set up the function or select partly, can all cancel the establishment of the first once through pressing buttons once again or selecting。</li></ol>
+<hr SIZE=1>
+<a name=edit></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-size:12pt">Editor's column operation instructions of the online editing machine：</span> 
+<ul>
+<li>Fence , editor of editing machine , is it support user edit editor frame of content to put mainly, if the content goes beyond the width of frame or length, will present and roll one automatically . Can change convertible editor different editor's states of frame through state , state of fence also in addition。</li></ul>
+<hr SIZE=1>
+<a name=state></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-size:12pt">State column operation instructions of the online editing machine：</span> 
+<p>Editing machine state fence is it have state of the editing machine change fence to put, four kinds of states in all are suitable for changing, is detailed as follows：<br><br><img src="Edit_Mode.gif" border="0" alt="" />：Editor's state (acquiescence), all editors' content is all that finding is the way of an income under this state。<br><br><img src="Code_Mode.gif"  border="0" alt="" />：Code state, all content of editor all show the editor by way of HTML mark source code under state this。<br><br><img src="View_Mode.gif"  border="0" alt="" />：Preview state, all contents all output the way to show with the page that can't be editted under this state, can utilize this result after exporting of editor's content of state preview。</p>
+<hr SIZE=1>
+<a name=skill></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-size:12pt">Using skill guide look of the editing machine：</span> 
+<ul>
+<li><b>It is the little in universe move</b><br>can is it after standing up , pull or duplicate editor frame to get editing machine directly to choose all with mouse corresponding page content, and picture , characters , CSS design , dynamic result ,etc. of original page can afford to remain untouched, needn't revise or add any code。 
+<li><b>It skilfully use not meddling in it broadcast automatically media function</b><br>there aren't media the functions automatically meddling in Broadcast, and this function still can discern the picture file , compress file ,etc.. Everybody can utilize function this is it set out polygenetic of available content to edit fully。 
+<li><b>It use by state flexibly preview</b><br>the editor can only show the static picture or player interface in state, is it change state into preview state can see real-time result of trends of content these at once to need only at this moment, if want to continue the editor, would only need to transform into editor's state again。</li></ul>
+<hr SIZE=1>
+<a name=question></a><span style="FONT-WEIGHT: bold; FONT-FAMILY: Tahoma;font-size:12pt">Key to difficulty of the online editing machine：</span> 
+<p>Q：I can any HTML grammar have any homepage-making experience, make good use of this editing machine , OK？<br><br>A：There is not any question definitely, because the editing machine is that the complete finding is an income , so HTML grammar is all produced automatically in the backstage. As for respect of using, editing machine this is it accomplish simple to use while being easy to try one's best too , believe you can is it use these powerful editing machine to learn within short time。<br><br><br>Q：Compared with input frame of ordinary text, what advantages place does HTML editing machine have？<br><br>A：Most heavy advantage to make user is it produce HTML contents of different designs and results to write convenient and swift, ordinary text input frame in the past is it realize these HTML content of result need user possess certain HTML grammar or UBB grammar to want, and write code way by hand while writing the content , except that not ocular, situation of just finding the result unsatisfactory etc. after still writing the good content and outputting frequently. Use HTML editing machine to totally stop the emergence of these situations。<br><br><br>Q：Why can't I use some or all functions of the editing machine？<br><br>A：Because the editing machine has used JAVASCRIPT customer end language, if the browser does not support JAVASCRIPT or close this function , the editing machine can't work normally . In addition, the browser edition that the editing machine needs the user is above IE5.5, otherwise the editing machine can't work normally either。<br><br><br></p>
+      ]]></value>
+    </date>
+  </ResourcesName>
+</Root>

@@ -1,0 +1,23 @@
+<Root>
+  <medisList eImgId="01" eType="0" eImgTitle="PE网印" eImgUrl="imageSlide/Technology/PE网印.JPG" eContacts="" />
+  <medisList eImgId="02" eType="0" eImgTitle="凹印2" eImgUrl="imageSlide/Technology/凹印2.JPG" eContacts="" />
+  <medisList eImgId="03" eType="0" eImgTitle="标签胶印" eImgUrl="imageSlide/Technology/标签胶印.JPG" eContacts="" />
+  <medisList eImgId="04" eType="0" eImgTitle="布标印" eImgUrl="imageSlide/Technology/布标印.JPG" eContacts="" />
+  <medisList eImgId="05" eType="0" eImgTitle="胶印-1" eImgUrl="imageSlide/Technology/胶印-1.JPG" eContacts="" />
+  <medisList eImgId="06" eType="0" eImgTitle="胶印" eImgUrl="imageSlide/Technology/胶印.JPG" eContacts="" />
+  <medisList eImgId="07" eType="0" eImgTitle="网印" eImgUrl="imageSlide/Technology/网印.JPG" eContacts="" />
+  <medisList eImgId="08" eType="0" eImgTitle="网印机子" eImgUrl="imageSlide/Technology/网印机子.JPG" eContacts="" />
+
+  <medisList eImgId="09" eType="1" eImgTitle="标切" eImgUrl="imageSlide/Technology/标切.JPG" eContacts="" />
+  <medisList eImgId="10" eType="1" eImgTitle="布标切" eImgUrl="imageSlide/Technology/布标切.JPG" eContacts="" />
+  <medisList eImgId="11" eType="1" eImgTitle="布袋模切" eImgUrl="imageSlide/Technology/布袋模切.JPG" eContacts="" />
+  <medisList eImgId="12" eType="1" eImgTitle="钢刀模切" eImgUrl="imageSlide/Technology/钢刀模切.JPG" eContacts="" />
+
+  <medisList eImgId="13" eType="2" eImgTitle="采购检测" eImgUrl="imageSlide/Technology/采购检测.JPG" eContacts="" />
+  <medisList eImgId="14" eType="2" eImgTitle="检测-0" eImgUrl="imageSlide/Technology/检测-0.JPG" eContacts="" />
+  <medisList eImgId="15" eType="2" eImgTitle="检测-4" eImgUrl="imageSlide/Technology/检测-4.JPG" eContacts="" />
+  <medisList eImgId="16" eType="2" eImgTitle="检测" eImgUrl="imageSlide/Technology/检测.JPG" eContacts="" />
+  <medisList eImgId="17" eType="2" eImgTitle="品检测" eImgUrl="imageSlide/Technology/品检测.JPG" eContacts="" />
+  <medisList eImgId="18" eType="2" eImgTitle="数量检测" eImgUrl="imageSlide/Technology/数量检测.JPG" eContacts="" />
+
+</Root>
